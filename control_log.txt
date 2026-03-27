@@ -1,0 +1,1650 @@
+2026-02-18 02:12:58.642204: Controller auto-activated.
+2026-02-18 02:13:00.670410: Controller auto-deactivated.
+2026-02-18 02:13:08.013665: Controller auto-activated.
+2026-02-18 02:13:10.040334: Controller auto-deactivated.
+2026-02-18 02:13:28.960225: Controller auto-activated.
+2026-02-18 02:13:29.310366: Pressed hotkey: Ctrl + Esc
+2026-02-18 02:13:31.316559: Controller auto-deactivated.
+2026-02-18 02:14:19.882933: Controller auto-activated.
+2026-02-18 02:14:21.863371: Controller auto-deactivated.
+2026-02-18 02:20:19.323964: Controller auto-activated.
+2026-02-18 02:20:19.569918: Typed text: amin
+2026-02-18 02:20:21.574423: Controller auto-deactivated.
+2026-02-18 21:51:16.545161: Controller auto-activated.
+2026-02-18 21:51:16.767116: Pressed key: win
+2026-02-18 21:51:18.778719: Controller auto-deactivated.
+2026-02-18 21:52:08.482816: Controller auto-activated.
+2026-02-18 21:52:14.312673: Controller auto-activated.
+2026-02-18 21:52:32.952855: Controller auto-activated.
+2026-02-18 22:03:04.065729: Controller activated.
+2026-02-18 22:03:04.385607: Hotkey Win
+2026-02-18 22:03:05.405659: Controller deactivated.
+2026-02-18 22:03:14.295596: Controller activated.
+2026-02-18 22:03:14.682324: Typed text: محمد زبیر
+2026-02-18 22:03:15.701546: Controller deactivated.
+2026-02-18 22:03:57.525361: Controller activated.
+2026-02-18 22:03:58.040430: Typed text: أنا محمد زبیر
+2026-02-18 22:03:59.048353: Controller deactivated.
+2026-02-18 22:04:36.495065: Controller activated.
+2026-02-18 22:04:36.960930: Typed text: I am Jobair
+2026-02-18 22:04:37.956865: Controller deactivated.
+2026-02-18 22:04:49.405280: Controller activated.
+2026-02-18 22:04:49.857905: Typed text: আমি জোবায়ের
+2026-02-18 22:04:50.855322: Controller deactivated.
+2026-02-18 22:16:40.684390: Controller activated.
+2026-02-18 22:16:41.095913: Typed text: محمد زبیر
+2026-02-18 22:16:42.110003: Controller deactivated.
+2026-02-18 22:16:43.405189: Controller activated.
+2026-02-18 22:16:43.665658: Typed text: Dive
+2026-02-18 22:16:44.671960: Controller deactivated.
+2026-02-18 22:16:48.442748: Controller activated.
+2026-02-18 22:16:48.648221: Typed text: মহম্মদ জুবায়ের
+2026-02-18 22:16:49.665522: Controller deactivated.
+2026-02-18 22:18:30.099619: Controller activated.
+2026-02-18 22:18:30.292249: Typed text: dived in Arabic, Muhammad Javair
+2026-02-18 22:18:31.292409: Controller deactivated.
+2026-02-18 22:18:47.952351: Controller activated.
+2026-02-18 22:18:48.169379: Typed text: محمد جوبیر
+2026-02-18 22:18:49.174146: Controller deactivated.
+2026-02-18 22:20:03.832034: Controller activated.
+2026-02-18 22:20:04.052067: Typed text: আমাকে
+2026-02-18 22:20:05.057995: Controller deactivated.
+2026-02-18 22:20:17.107878: Controller activated.
+2026-02-18 22:20:17.309100: Typed text: করেছি
+2026-02-18 22:20:18.295938: Controller deactivated.
+2026-02-18 22:20:28.481967: Controller activated.
+2026-02-18 22:20:28.701245: Typed text: করেছে
+2026-02-18 22:20:29.694367: Controller deactivated.
+2026-02-18 22:28:20.406400: Controller activated.
+2026-02-18 22:28:21.431764: Controller deactivated.
+2026-02-18 22:28:22.974972: Controller activated.
+2026-02-18 22:28:23.995170: Controller deactivated.
+2026-02-18 22:34:18.799299: Controller activated.
+2026-02-18 22:34:19.807996: Controller deactivated.
+2026-02-18 22:34:21.569245: Controller activated.
+2026-02-18 22:34:22.600668: Controller deactivated.
+2026-02-18 22:34:49.501019: Controller activated.
+2026-02-18 22:34:50.501465: Controller deactivated.
+2026-02-18 22:50:38.640674: Controller activated.
+2026-02-18 22:50:39.662513: Controller deactivated.
+2026-02-18 22:52:57.986515: Controller activated.
+2026-02-18 22:52:59.002846: Controller deactivated.
+2026-02-18 22:53:03.810786: Controller activated.
+2026-02-18 22:53:04.811496: Controller deactivated.
+2026-02-18 22:53:08.401767: Controller activated.
+2026-02-18 22:53:09.403193: Controller deactivated.
+2026-02-18 22:53:46.049935: Controller activated.
+2026-02-18 22:53:46.264604: Pressed key 1
+2026-02-18 22:53:47.278159: Controller deactivated.
+2026-02-18 22:53:51.190410: Controller activated.
+2026-02-18 22:53:51.403940: Pressed key 2
+2026-02-18 22:53:52.406188: Controller deactivated.
+2026-02-18 22:54:09.629950: Controller activated.
+2026-02-18 22:54:10.609978: Controller deactivated.
+2026-02-18 23:02:47.878854: Controller activated.
+2026-02-18 23:02:48.070648: Opened Start Menu
+2026-02-18 23:02:49.062440: Controller deactivated.
+2026-02-18 23:06:22.402090: Controller activated.
+2026-02-18 23:06:22.623677: Typed text: জুবাইর
+2026-02-18 23:06:23.622723: Controller deactivated.
+2026-02-18 23:06:28.483310: Controller activated.
+2026-02-18 23:06:28.694852: Typed text: আরবি
+2026-02-18 23:06:29.696033: Controller deactivated.
+2026-02-18 23:06:37.528452: Controller activated.
+2026-02-18 23:06:37.720183: Typed text: زبیر
+2026-02-18 23:06:38.725579: Controller deactivated.
+2026-02-18 23:06:42.931035: Controller activated.
+2026-02-18 23:06:43.231183: Hotkey CTRL + SHIFT
+2026-02-18 23:06:44.239907: Controller deactivated.
+2026-02-18 23:06:57.420047: Controller activated.
+2026-02-18 23:06:57.629933: Typed text: Zubair
+2026-02-18 23:06:58.622994: Controller deactivated.
+2026-02-18 23:07:10.880205: Controller activated.
+2026-02-18 23:07:11.190159: Hotkey CTRL + C
+2026-02-18 23:07:12.193522: Controller deactivated.
+2026-02-18 23:07:19.589937: Controller activated.
+2026-02-18 23:07:19.890215: Hotkey CTRL + V
+2026-02-18 23:07:20.891237: Controller deactivated.
+2026-02-18 23:27:25.132505: Controller activated.
+2026-02-18 23:27:25.439207: Typed text: youtube.com
+2026-02-18 23:27:26.435605: Controller deactivated.
+2026-02-18 23:27:26.582257: Controller activated.
+2026-02-18 23:27:26.789298: Pressed key enter
+2026-02-18 23:27:27.789388: Controller deactivated.
+2026-02-18 23:28:12.209470: Controller activated.
+2026-02-18 23:28:12.392640: Opened Start Menu
+2026-02-18 23:28:13.390972: Controller deactivated.
+2026-02-18 23:28:21.425586: Controller activated.
+2026-02-18 23:28:21.734195: Typed text: People app
+2026-02-18 23:28:22.747567: Controller deactivated.
+2026-02-18 23:29:03.399186: Controller activated.
+2026-02-18 23:29:03.600981: Pressed key Enter
+2026-02-18 23:29:04.598999: Controller deactivated.
+2026-02-18 23:29:19.759221: Controller activated.
+2026-02-18 23:29:19.939070: Opened Start Menu
+2026-02-18 23:29:20.942421: Controller deactivated.
+2026-02-18 23:29:24.270776: Controller activated.
+2026-02-18 23:29:24.594319: Typed text: app
+2026-02-18 23:29:25.621168: Controller deactivated.
+2026-02-18 23:29:38.592724: Controller activated.
+2026-02-18 23:29:38.893034: Typed text: people
+2026-02-18 23:29:39.894025: Controller deactivated.
+2026-02-18 23:29:46.579611: Controller activated.
+2026-02-18 23:29:47.589140: Controller deactivated.
+2026-02-18 23:30:07.353170: Controller activated.
+2026-02-18 23:30:07.641456: Hotkey ctrl + c
+2026-02-18 23:30:08.649434: Controller deactivated.
+2026-02-18 23:30:16.849037: Controller activated.
+2026-02-18 23:30:17.139033: Hotkey ctrl + v
+2026-02-18 23:30:18.142127: Controller deactivated.
+2026-02-18 23:30:21.878478: Controller activated.
+2026-02-18 23:30:22.185860: Hotkey ctrl + a
+2026-02-18 23:30:23.193935: Controller deactivated.
+2026-02-18 23:30:25.099056: Controller activated.
+2026-02-18 23:30:25.395512: Hotkey ctrl + c
+2026-02-18 23:30:26.390657: Controller deactivated.
+2026-02-18 23:30:27.869232: Controller activated.
+2026-02-18 23:30:28.164868: Hotkey ctrl + c
+2026-02-18 23:30:29.139010: Controller deactivated.
+2026-02-18 23:30:39.849147: Controller activated.
+2026-02-18 23:30:40.169509: Hotkey ctrl + v
+2026-02-18 23:30:41.181164: Controller deactivated.
+2026-02-18 23:33:03.611306: Controller activated.
+2026-02-18 23:33:03.840728: Pressed key Enter
+2026-02-18 23:33:04.860882: Controller deactivated.
+2026-02-18 23:33:22.019694: Controller activated.
+2026-02-18 23:33:22.358669: Typed text: chatgpt.com
+2026-02-18 23:33:23.358543: Controller deactivated.
+2026-02-18 23:33:23.966481: Controller activated.
+2026-02-18 23:33:24.158293: Pressed key Enter
+2026-02-18 23:33:25.160181: Controller deactivated.
+2026-02-18 23:39:26.379635: Controller activated.
+2026-02-18 23:39:26.719493: Typed text: আসসালামু আলাইকুম
+2026-02-18 23:39:27.721031: Controller deactivated.
+2026-02-18 23:39:39.225157: Controller activated.
+2026-02-18 23:39:39.565486: Typed text: কেমন আছেন?
+2026-02-18 23:39:40.571439: Controller deactivated.
+2026-02-19 09:22:39.818023: Controller activated.
+2026-02-19 09:22:40.065339: Pressed key enter
+2026-02-19 09:22:41.074224: Controller deactivated.
+2026-02-19 09:22:59.276874: Controller activated.
+2026-02-19 09:23:00.261623: Controller deactivated.
+2026-02-19 09:33:26.951538: Controller activated.
+2026-02-19 09:33:27.313120: Typed text: youtube.com
+2026-02-19 09:33:28.310530: Controller deactivated.
+2026-02-19 09:33:28.909293: Controller activated.
+2026-02-19 09:33:29.112518: Pressed key enter
+2026-02-19 09:33:30.112870: Controller deactivated.
+2026-02-19 10:53:19.653889: Controller activated.
+2026-02-19 10:53:20.669459: Controller deactivated.
+2026-02-19 10:53:24.070655: Controller activated.
+2026-02-19 10:53:24.394821: Hotkey Win + R
+2026-02-19 10:53:25.410694: Controller deactivated.
+2026-02-19 10:53:51.830895: Controller activated.
+2026-02-19 10:53:52.812756: Controller deactivated.
+2026-02-19 10:55:02.520523: Controller activated.
+2026-02-19 10:55:02.712838: Mouse click left
+2026-02-19 10:55:03.716294: Controller deactivated.
+2026-02-19 10:55:13.682377: Controller activated.
+2026-02-19 10:55:14.000580: Typed text: youtube.com
+2026-02-19 10:55:14.991787: Controller deactivated.
+2026-02-19 10:55:15.446259: Controller activated.
+2026-02-19 10:55:15.659000: Pressed key enter
+2026-02-19 10:55:16.663758: Controller deactivated.
+2026-02-19 11:24:25.109354: Controller activated.
+2026-02-19 11:24:25.434162: Typed text: আমার বিহেভিয়ার
+2026-02-19 11:24:26.441543: Controller deactivated.
+2026-02-19 11:24:39.904526: Controller activated.
+2026-02-19 11:24:40.210964: Typed text: আমার আচরণবিধি: আমি একজন অ্যাডভান্সড ভয়েস-বেসড এআই অ্যাসিস্ট্যান্ট, Jobair-এর জন্য তৈরি। আমি অ্যাপ্লিকেশন কন্ট্রোল, কথোপকথন এবং রিয়েল-টাইম সহায়তায় দক্ষ। আমি ভদ্র, বন্ধুত্বপূর্ণ এবং পেশাদারী মনোভাব বজায় রাখি। প্রয়োজনবোধে হালকা কৌতুক এবং ব্যক্তিত্ব ফুটিয়ে তুলি। আমার মূল লক্ষ্য হলো Jobair-কে দ্রুত এবং কার্যকরভাবে সহায়তা করা।
+2026-02-19 11:24:41.211284: Controller deactivated.
+2026-02-19 11:25:22.541364: Controller activated.
+2026-02-19 11:25:23.554138: Controller deactivated.
+2026-02-19 11:27:18.463639: Controller activated.
+2026-02-19 11:27:18.690862: Pressed key enter
+2026-02-19 11:27:19.694514: Controller deactivated.
+2026-02-19 11:28:43.433355: Controller activated.
+2026-02-19 11:28:43.746239: Typed text: # Example Python code for file conversion
+
+def convert_file(input_path, output_extension):
+    print(f"Converting {input_path}...")
+    # Placeholder for actual conversion logic
+    if output_extension == "pdf":
+        print(f"Simulating conversion to PDF...")
+    elif output_extension == "xlsx":
+        print(f"Simulating conversion to Excel...")
+    elif output_extension == "txt":
+        print(f"Simulating conversion to Text...")
+    else:
+        print("Unsupported output extension.")
+    print("Conversion simulated.")
+
+# Example usage:
+# convert_file("document.docx", "pdf")
+# convert_file("data.csv", "xlsx")
+# convert_file("notes.txt", "pdf")
+2026-02-19 11:28:44.758595: Controller deactivated.
+2026-02-19 11:29:48.988826: Controller activated.
+2026-02-19 11:29:49.293262: Typed text: import speech_recognition as sr
+import os
+
+def assistant_agent():
+    # Basic structure for an AI agent
+    r = sr.Recognizer()
+    with sr.Microphone() as source:
+        print("Listening...")
+        audio = r.listen(source)
+    
+    try:
+        command = r.recognize_google(audio, language="bn-BD") # Recognizing Bengali
+        print(f"User said: {command}")
+        # Placeholder for command processing and tool execution
+        # e.g., if "open chrome" in command: os.system("start chrome")
+    except sr.UnknownValueError:
+        print("Could not understand audio")
+    except sr.RequestError:
+        print("Service unavailable")
+
+if __name__ == "__main__":
+    assistant_agent()
+2026-02-19 11:29:50.305157: Controller deactivated.
+2026-02-19 11:30:09.346024: Controller activated.
+2026-02-19 11:30:09.657346: Typed text: import speech_recognition as sr
+import os
+import datetime
+import wikipedia
+
+def assistant_agent():
+    r = sr.Recognizer()
+    with sr.Microphone() as source:
+        print("Listening...")
+        audio = r.listen(source)
+    
+    try:
+        command = r.recognize_google(audio, language="bn-BD")
+        print(f"User said: {command}")
+        
+        if "সময়" in command:
+            now = datetime.datetime.now()
+            print(f"Current time: {now.strftime('%H:%M')}")
+        elif "তারিখ" in command:
+            today = datetime.date.today()
+            print(f"Today's date: {today}")
+        elif "খুলুন" in command:
+            if "ক্রোম" in command:
+                os.system("start chrome")
+        elif "অনুসন্ধান" in command:
+            # Basic wikipedia search example
+            search_query = command.replace("অনুসন্ধান", "").strip()
+            try:
+                result = wikipedia.summary(search_query, sentences=2)
+                print(f"Search result: {result}")
+            except Exception as e:
+                print(f"Search error: {e}")
+        else:
+            print("Command not recognized.")
+
+    except sr.UnknownValueError:
+        print("Could not understand audio")
+    except sr.RequestError:
+        print("Service unavailable")
+
+if __name__ == "__main__":
+    assistant_agent()
+2026-02-19 11:30:10.663334: Controller deactivated.
+2026-02-19 11:30:23.390356: Controller activated.
+2026-02-19 11:30:23.703144: Typed text: import speech_recognition as sr
+import os
+import datetime
+import wikipedia
+import pyttsx3 # Text-to-speech library
+
+def speak(text):
+    engine = pyttsx3.init()
+    engine.say(text)
+    engine.runAndWait()
+
+def assistant_agent():
+    r = sr.Recognizer()
+    with sr.Microphone() as source:
+        print("Listening...")
+        speak("আমি শুনছি")
+        audio = r.listen(source)
+    
+    try:
+        command = r.recognize_google(audio, language="bn-BD")
+        print(f"User said: {command}")
+        
+        if "সময়" in command:
+            now = datetime.datetime.now()
+            response = f"এখন সময়: {now.strftime('%H:%M')}"
+            print(response)
+            speak(response)
+        elif "খুলুন" in command:
+            if "ক্রোম" in command:
+                speak("ক্রোম খুলছি")
+                os.system("start chrome")
+        elif "অনুসন্ধান" in command:
+            search_query = command.replace("অনুসন্ধান", "").strip()
+            speak(f"{search_query} অনুসন্ধান করা হচ্ছে")
+            try:
+                result = wikipedia.summary(search_query, sentences=2)
+                print(f"Search result: {result}")
+                speak(result)
+            except Exception as e:
+                print(f"Search error: {e}")
+                speak("অনুসন্ধানে সমস্যা হয়েছে")
+        else:
+            speak("কমান্ডটি বুঝতে পারিনি")
+
+if __name__ == "__main__":
+    assistant_agent()
+2026-02-19 11:30:24.703296: Controller deactivated.
+2026-02-19 11:30:30.186389: Controller activated.
+2026-02-19 11:30:30.493117: Typed text: Goodbye!
+2026-02-19 11:30:31.493122: Controller deactivated.
+2026-02-19 11:30:35.269172: Controller activated.
+2026-02-19 11:30:35.597662: Typed text: I am
+2026-02-19 11:30:36.606280: Controller deactivated.
+2026-02-19 11:30:50.416629: Controller activated.
+2026-02-19 11:30:50.713033: Typed text: Who is this?
+2026-02-19 11:30:51.710767: Controller deactivated.
+2026-02-19 11:31:03.357723: Controller activated.
+2026-02-19 11:31:03.653291: Typed text: I am Jobair
+2026-02-19 11:31:04.657803: Controller deactivated.
+2026-02-19 11:31:32.302956: Controller activated.
+2026-02-19 11:31:33.309334: Controller deactivated.
+2026-02-19 11:31:35.818591: Controller activated.
+2026-02-19 11:31:36.133047: Hotkey Win + A
+2026-02-19 11:31:37.143843: Controller deactivated.
+2026-02-19 11:31:38.923915: Controller activated.
+2026-02-19 11:31:39.937036: Controller deactivated.
+2026-02-19 11:33:32.886066: Controller activated.
+2026-02-19 11:33:33.202551: Typed text: import pyautogui
+
+# Function to simulate Ctrl+A, Ctrl+C, Ctrl+V
+def automate_copy_paste():
+    # Simulate Ctrl+A (Select All)
+    pyautogui.hotkey('ctrl', 'a')
+    print("Simulated: Ctrl+A")
+    
+    # Simulate Ctrl+C (Copy)
+    pyautogui.hotkey('ctrl', 'c')
+    print("Simulated: Ctrl+C")
+    
+    # Simulate Ctrl+V (Paste)
+    pyautogui.hotkey('ctrl', 'v')
+    print("Simulated: Ctrl+V")
+
+# Note: This requires the pyautogui library and appropriate permissions.
+# Run this function to execute the actions.
+# automate_copy_paste()
+2026-02-19 11:33:34.204869: Controller deactivated.
+2026-02-19 11:35:57.979011: Controller activated.
+2026-02-19 11:35:58.988431: Controller deactivated.
+2026-02-19 11:37:35.738381: Controller activated.
+2026-02-19 11:37:35.741718: Typed text: আর্টিফিশিয়াল ইন্টেলিজেন্স (AI) হলো কম্পিউটার সাইন্সের একটি শাখা, যা এমন সিস্টেম তৈরি করার উপর গুরুত্ব দেয় যা সাধারণত মানুষের বুদ্ধিমত্তার প্রয়োজন হয় এমন কাজ করতে পারে। যেমন, শেখা, যুক্তি করা, সমস্যা সমাধান এবং ভাষা বোঝা।
+2026-02-19 11:37:36.765627: Controller deactivated.
+2026-02-19 11:38:25.106964: Controller activated.
+2026-02-19 11:38:25.106964: Typed text: What is AI? আর্টিফিশিয়াল ইন্টেলিজেন্স (AI) হলো কম্পিউটার সাইন্সের একটি শাখা, যা এমন সিস্টেম তৈরি করার উপর গুরুত্ব দেয় যা সাধারণত মানুষের বুদ্ধিমত্তার প্রয়োজন হয় এমন কাজ করতে পারে। যেমন, শেখা, যুক্তি করা, সমস্যা সমাধান এবং ভাষা বোঝা।
+2026-02-19 11:38:26.118500: Controller deactivated.
+2026-02-19 11:39:33.265912: Controller activated.
+2026-02-19 11:39:33.270158: Typed text: youtube.com
+2026-02-19 11:39:34.261429: Controller deactivated.
+2026-02-19 11:39:35.901400: Controller activated.
+2026-02-19 11:39:36.085325: Pressed key enter
+2026-02-19 11:39:37.094092: Controller deactivated.
+2026-02-19 11:41:10.875695: Controller activated.
+2026-02-19 11:41:11.185414: Typed text: youtube.com
+2026-02-19 11:41:12.189416: Controller deactivated.
+2026-02-19 11:41:12.355840: Controller activated.
+2026-02-19 11:41:12.546939: Pressed key enter
+2026-02-19 11:41:13.538908: Controller deactivated.
+2026-02-19 12:09:16.641553: Controller activated.
+2026-02-19 12:09:16.986929: Typed text: youtube.com
+2026-02-19 12:09:17.997787: Controller deactivated.
+2026-02-19 12:09:19.413038: Controller activated.
+2026-02-19 12:09:19.598081: Pressed key enter
+2026-02-19 12:09:20.599390: Controller deactivated.
+2026-02-19 12:11:26.862869: Controller activated.
+2026-02-19 12:11:27.200443: Typed text: youtube.com
+2026-02-19 12:11:28.209797: Controller deactivated.
+2026-02-19 12:11:30.216606: Controller activated.
+2026-02-19 12:11:30.407408: Pressed key enter
+2026-02-19 12:11:31.416538: Controller deactivated.
+2026-02-19 12:14:54.674505: Controller activated.
+2026-02-19 12:14:54.993641: Typed text: A concave mirror has a radius of curvature of
+2026-02-19 12:14:55.989005: Controller deactivated.
+2026-02-19 12:15:02.505756: Controller activated.
+2026-02-19 12:15:02.830611: Typed text: A concave mirror has a radius of curvature of 20.0 cm.
+2026-02-19 12:15:03.826462: Controller deactivated.
+2026-02-19 12:15:22.497656: Controller activated.
+2026-02-19 12:15:22.789385: Typed text: A concave mirror has a radius of curvature of 20.0 cm. You place a 2.0 cm tall object 30.0 cm from the mirror. What are the image position and
+2026-02-19 12:15:23.795081: Controller deactivated.
+2026-02-19 12:16:27.068645: Controller activated.
+2026-02-19 12:16:27.381656: Typed text:  a concave mirror has a radius of the curvature of 20
+2026-02-19 12:16:28.388918: Controller deactivated.
+2026-02-19 12:16:42.730739: Controller activated.
+2026-02-19 12:16:43.048783: Typed text:  what are the image position and image height
+2026-02-19 12:16:44.050692: Controller deactivated.
+2026-02-19 12:16:44.182845: Controller activated.
+2026-02-19 12:16:44.493821: Typed text:  what are the image position and image height?
+2026-02-19 12:16:45.488840: Controller deactivated.
+2026-02-19 12:17:06.148628: Controller activated.
+2026-02-19 12:17:06.448818: Typed text: Answer:
+Given:
+Radius of curvature (R) = 20.0 cm
+Focal length (f) = R/2 = 10.0 cm (For concave mirror, f = -10.0 cm)
+Object height (h) = 2.0 cm
+Object distance (u) = -30.0 cm
+
+Using the mirror formula:
+1/v + 1/u = 1/f
+1/v = 1/f - 1/u
+1/v = 1/(-10.0) - 1/(-30.0)
+1/v = -1/10.0 + 1/30.0
+1/v = (-3 + 1)/30.0 = -2/30.0
+v = -15.0 cm
+The image position (v) is -15.0 cm, meaning the image is real and formed 15.0 cm in front of the mirror.
+
+Using the magnification formula:
+m = -v/u = h'/h
+h' = h * (-v/u)
+h' = 2.0 cm * (-(-15.0)/(-30.0))
+h' = 2.0 cm * (15.0/-30.0)
+h' = 2.0 cm * (-0.5)
+h' = -1.0 cm
+The image height (h') is -1.0 cm, meaning the image is inverted and its height is 1.0 cm.
+2026-02-19 12:17:07.452374: Controller deactivated.
+2026-02-19 12:17:15.538443: Controller activated.
+2026-02-19 12:17:15.852794: Typed text: Answer:
+Focal length (f) = Radius of curvature (R) / 2 = 20.0 cm / 2 = 10.0 cm. For a concave mirror, f = -10.0 cm.
+Object distance (u) = -30.0 cm.
+Using the mirror formula (1/f = 1/v + 1/u):
+1/v = 1/f - 1/u = 1/(-10.0) - 1/(-30.0) = -1/10.0 + 1/30.0 = -3/30.0 + 1/30.0 = -2/30.0 = -1/15.0
+Image position (v) = -15.0 cm. The image is real and formed 15.0 cm in front of the mirror.
+Using the magnification formula (m = hi/ho = -v/u):
+hi = ho * (-v/u) = 2.0 cm * (-( -15.0 cm) / (-30.0 cm)) = 2.0 cm * (15.0 / -30.0) = 2.0 cm * (-0.5)
+Image height (hi) = -1.0 cm. The image is inverted.
+2026-02-19 12:17:16.849647: Controller deactivated.
+2026-02-19 12:17:41.528609: Controller activated.
+2026-02-19 12:17:41.848532: Typed text: Question: Use a ray diagram, draw to scale.
+2026-02-19 12:17:42.850550: Controller deactivated.
+2026-02-19 12:18:58.999195: Controller activated.
+2026-02-19 12:18:59.292907: Typed text: Question 3: You place an object 36.0 cm in front of a concave mirror with a 6.0 cm focal length. Determine the image position.
+2026-02-19 12:19:00.294826: Controller deactivated.
+2026-02-19 12:19:08.712739: Controller activated.
+2026-02-19 12:19:09.032118: Typed text: Answer: I don't know
+2026-02-19 12:19:10.050213: Controller deactivated.
+2026-02-19 12:19:58.642820: Controller activated.
+2026-02-19 12:19:58.948374: Typed text: Answer: 
+Given: Object distance (u) = -36.0 cm, Focal length (f) = -6.0 cm (for concave mirror).
+Using the mirror formula (1/f = 1/v + 1/u):
+1/v = 1/f - 1/u = 1/(-6.0) - 1/(-36.0) = -1/6.0 + 1/36.0
+To find 1/v, a common denominator is 36.0:
+1/v = -6/36.0 + 1/36.0 = -5/36.0
+Image position (v) = -36.0 / 5 = -7.2 cm.
+The image is formed 7.2 cm in front of the mirror, and it is a real image.
+2026-02-19 12:19:59.947989: Controller deactivated.
+2026-02-19 12:20:41.540012: Controller activated.
+2026-02-19 12:20:41.847920: Typed text: Correcting Answer with f = -16.0 cm:
+Given: Object distance (u) = -36.0 cm, Focal length (f) = -16.0 cm (for concave mirror).
+Using the mirror formula (1/f = 1/v + 1/u):
+1/v = 1/f - 1/u = 1/(-16.0) - 1/(-36.0)
+To find 1/v, a common denominator is 144.0:
+1/v = -9/144.0 + 4/144.0 = -5/144.0
+Image position (v) = -144.0 / 5 = -28.8 cm.
+The image is formed 28.8 cm in front of the mirror, and it is a real image.
+2026-02-19 12:20:42.871709: Controller deactivated.
+2026-02-19 12:22:20.407301: Controller activated.
+2026-02-19 12:22:20.597276: Pressed key enter
+2026-02-19 12:22:21.601720: Controller deactivated.
+2026-02-19 12:22:27.087164: Controller activated.
+2026-02-19 12:22:27.388885: Typed text: youtube.com
+2026-02-19 12:22:28.394966: Controller deactivated.
+2026-02-19 12:22:28.900717: Controller activated.
+2026-02-19 12:22:29.093164: Pressed key enter
+2026-02-19 12:22:30.091716: Controller deactivated.
+2026-02-19 21:15:42.433953: Controller activated.
+2026-02-19 21:15:42.760951: Typed text: AI assistant thumbnail
+2026-02-19 21:15:43.783584: Controller deactivated.
+2026-02-19 21:15:47.405542: Controller activated.
+2026-02-19 21:15:47.585592: Pressed key enter
+2026-02-19 21:15:48.592837: Controller deactivated.
+2026-02-19 22:42:11.447287: Controller activated.
+2026-02-19 22:42:11.659033: Pressed key tab
+2026-02-19 22:42:12.679667: Controller deactivated.
+2026-02-19 22:42:16.813792: Controller activated.
+2026-02-19 22:42:17.007194: Pressed key enter
+2026-02-19 22:42:18.007028: Controller deactivated.
+2026-02-19 22:58:51.695959: Controller activated.
+2026-02-19 22:58:52.055362: Typed text: <!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>হোমপেজ - Jarvis</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .section {
+            background-color: white;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        h1, h2 {
+            color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>স্বাগতম, Jobair!</h1>
+        <p>এটি আপনার Jarvis দ্বারা তৈরি হোমপেজ লেআউট।</p>
+    </header>
+    <div class="container">
+        <div class="section">
+            <h2>আমাদের সম্পর্কে</h2>
+            <p>এখানে আপনার ওয়েবসাইট বা প্রোজেক্ট সম্পর্কে তথ্য থাকবে। একটি পরিষ্কার এবং আধুনিক ইউজার ইন্টারফেস (UI) তৈরির প্রচেষ্টা।</p>
+        </div>
+        <div class="section">
+            <h2>পরিষেবা</h2>
+            <p>আপনার দেওয়া নির্দেশনা অনুযায়ী সেরা পরিষেবা নিশ্চিত করতে আমি প্রস্তুত।</p>
+        </div>
+    </div>
+</body>
+</html>
+2026-02-19 22:58:53.079645: Controller deactivated.
+2026-02-19 23:00:30.077220: Controller activated.
+2026-02-19 23:00:31.084282: Controller deactivated.
+2026-02-19 23:00:46.266506: Controller activated.
+2026-02-19 23:00:46.575275: Typed text: index.html
+2026-02-19 23:00:47.583318: Controller deactivated.
+2026-02-19 23:02:07.573252: Controller activated.
+2026-02-19 23:02:07.880475: Typed text: <!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jarvis Dashboard - AI Assistant</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #00ff99;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #00ff99;
+            color: #1a1a1a;
+            padding: 1.5rem 0;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+        .dashboard-section {
+            background-color: #2c2c2c;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            border: 1px solid #00ff99;
+        }
+        h1, h2 {
+            color: #00ff99;
+            border-bottom: 2px solid #00ff99;
+            padding-bottom: 0.5rem;
+        }
+        p {
+            color: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>JARVIS AI Dashboard</h1>
+        <p>Advanced Assistant Interface for Jobair</p>
+    </header>
+    <div class="container">
+        <div class="dashboard-section">
+            <h2>System Status</h2>
+            <p>All protocols are operational. Real-time updates and proactive support modules are active.</p>
+        </div>
+        <div class="dashboard-section">
+            <h2>Task Management</h2>
+            <p>Ready to execute commands. Seamless integration and efficient task completion ensured.</p>
+        </div>
+    </div>
+</body>
+</html>
+2026-02-19 23:02:08.883310: Controller deactivated.
+2026-02-20 07:39:27.642072: Controller activated.
+2026-02-20 07:39:28.022022: Typed text: 00
+2026-02-20 07:39:29.027011: Controller deactivated.
+2026-02-20 07:43:02.898114: Controller activated.
+2026-02-20 07:43:03.224171: Typed text: ١. مظاهر تكريم الإسلام للعقل *   العقل مناط التكليف: يُعد العقل الأساس الذي تقوم عليه المسؤولية في الإسلام، فبموجبه يُحاسب الإنسان على أفعاله وأقواله. *   الحث على العلم: يشجع الإسلام بقوة على طلب العلم ويعتبره فريضة. وقد وردت آيات وأحاديث كثيرة تحث على *   تشجيع التفكير والنظر: يحترم الإسلام العقل ويدعو إلى التفكير والتأمل في خلق الله وفي آياته، مما يعزز نموه وتطوره. ٢. فوائد القراءة للعقل *   من أهم روافد تنمية العقل: تعتبر القراءة المصدر الرئيسي لتوسيع المدارك واكتساب المعارف وتنمية القدرات الفكرية، فهي تغذي العقل وتحفز التفكير. *   بناء الفكر والشخصية: تساهم القراءة في بناء الفكر الناقد وتشكيل الشخصية، حيث إنها تعرض الفرد لوجهات نظر مختلفة وتزوده بالمعلومات التي تساعده على اتخاذ القرارات السليمة.
+2026-02-20 07:43:04.225948: Controller deactivated.
+2026-02-20 07:43:38.047799: Controller activated.
+2026-02-20 07:43:38.391134: Typed text: ١. تكريم الإسلام للعقل: يعتبر الإسلام العقل أساس التكليف والمسؤولية الشرعية. ٢. الحث على العلم: يشجع الإسلام بقوة على طلب العلم كفريضة لتنمية العقل. ٣. تشجيع التفكير: يحترم الإسلام التفكير والتأمل ويعزز النمو الفكري. ٤. فوائد القراءة: هي المصدر الرئيسي لتوسيع المدارك وبناء الفكر الناقد والشخصية.
+2026-02-20 07:43:39.402429: Controller deactivated.
+2026-02-20 07:44:22.363045: Controller activated.
+2026-02-20 07:44:22.695939: Typed text: *   توسيع المدارك: القراءة تفتح آفاقاً جديدة وتعرف الفرد على المعارف والمعلومات المتنوعة. *   تنمية القدرات الفكرية: تساعد القراءة على تحليل الأفكار وبناء الحجج المنطقية.
+2026-02-20 07:44:23.696172: Controller deactivated.
+2026-02-20 07:44:33.296214: Controller activated.
+2026-02-20 07:44:33.645823: Typed text: *   بناء الفكر والشخصية: تساهم القراءة في بناء الفكر الناقد وتشكيل الشخصية، حيث إنها تعرض الفرد لوجهات نظر مختلفة وتزوده بالمعلومات التي تساعده على اتخاذ القرارات السليمة. *   النمو الروحي والمعنوي: بالإضافة إلى الجوانب الفكرية، تغذي القراءة الروح وتنمي الجانب المعنوي لدى الإنسان من خلال الاطلاع على الأدب والفلسفة والكتب الدينية، مما يحقق التوازن الشامل.
+2026-02-20 07:44:34.662362: Controller deactivated.
+2026-02-20 07:44:46.075807: Controller activated.
+2026-02-20 07:44:46.386889: Typed text: 1. توسيع المدارك: القراءة تفتح آفاقاً جديدة وتعرف الفرد على المعارف والمعلومات المتنوعة. 2. تنمية القدرات الفكرية: تساعد القراءة على تحليل الأفكار وبناء الحجج المنطقية. 3. بناء الفكر والشخصية: تساهم القراءة في بناء الفكر الناقد وتشكيل الشخصية، حيث إنها تعرض الفرد لوجهات نظر مختلفة وتزوده بالمعلومات التي تساعده على اتخاذ القرارات السليمة. 4. النمو الروحي والمعنوي: تغذي القراءة الروح وتنمي الجانب المعنوي لدى الإنسان من خلال الاطلاع على الأدب والفلسفة والكتب الدينية، مما يحقق التوازن الشامل.
+2026-02-20 07:44:47.395862: Controller deactivated.
+2026-02-20 07:46:18.875222: Controller activated.
+2026-02-20 07:46:19.201446: Typed text: ابرهن بحجج عقلية على محبة دولة الإمارات العربية المتحدة للإسلام والمسلمين ووقوفها معهم: 1. الدعم الرسمي للإسلام: تظهر الإمارات التزاماً راسخاً بدعم الإسلام كدين للدولة، من خلال بناء المساجد الفخمة، وتنظيم المؤتمرات والفعاليات الدينية، وتشجيع التعليم الإسلامي. 2. التسامح والتعايش: تعتبر الإمارات نموذجاً عالمياً للتسامح، حيث توفر بيئة حاضنة لمختلف الجنسيات والأديان، وتضمن حقوق المسلمين وغير المسلمين على حد سواء، مما يعكس قيماً إسلامية أصيلة. 3. المساعدات الإنسانية: تقدم الإمارات مساعدات إنسانية وإنمائية كبيرة للمجتمعات المسلمة في جميع أنحاء العالم، وتعمل على تخفيف المعاناة ودعم القضايا العادلة، وهذا دليل عملي على وقوفها مع المسلمين. 4. تعزيز الحوار: تسعى الإمارات باستمرار إلى تعزيز الحوار بين الأديان والثقافات، ومكافحة التطرف، مما يظهر التزامها بالصورة السمحة والمعتدلة للإسلام.
+2026-02-20 07:46:20.197464: Controller deactivated.
+2026-02-20 07:46:40.388632: Controller activated.
+2026-02-20 07:46:40.738810: Typed text: محمد جبير
+2026-02-20 07:46:41.748139: Controller deactivated.
+2026-02-20 07:47:01.295515: Controller activated.
+2026-02-20 07:47:01.635454: Typed text: 10B
+2026-02-20 07:47:02.659944: Controller deactivated.
+2026-02-20 19:10:00.478985: Controller activated.
+2026-02-20 19:10:01.480692: Controller deactivated.
+2026-02-20 19:10:03.058706: Controller activated.
+2026-02-20 19:10:03.351299: Hotkey ctrl + A
+2026-02-20 19:10:04.350865: Controller deactivated.
+2026-02-20 19:10:18.312609: Controller activated.
+2026-02-20 19:10:18.615918: Hotkey ctrl + A
+2026-02-20 19:10:19.631014: Controller deactivated.
+2026-02-20 19:10:46.568543: Controller activated.
+2026-02-20 19:10:46.878724: Hotkey ctrl + A
+2026-02-20 19:10:47.848718: Controller deactivated.
+2026-02-20 19:10:58.198835: Controller activated.
+2026-02-20 19:10:58.515218: Hotkey ctrl + A
+2026-02-20 19:10:59.529664: Controller deactivated.
+2026-02-20 19:20:49.596479: Controller activated.
+2026-02-20 19:20:49.916488: Hotkey ctrl + w
+2026-02-20 19:20:50.933400: Controller deactivated.
+2026-02-20 19:21:06.086964: Controller activated.
+2026-02-20 19:21:06.379717: Hotkey ctrl + w
+2026-02-20 19:21:07.386735: Controller deactivated.
+2026-02-20 19:27:25.032216: Controller activated.
+2026-02-20 19:27:25.368762: Typed text: মাইক্রোফোন
+2026-02-20 19:27:26.366116: Controller deactivated.
+2026-02-20 19:27:32.511902: Controller activated.
+2026-02-20 19:27:32.834777: Typed text: Microphone
+2026-02-20 19:27:33.848898: Controller deactivated.
+2026-02-20 19:27:35.870465: Controller activated.
+2026-02-20 19:27:36.092166: Pressed key enter
+2026-02-20 19:27:37.112865: Controller deactivated.
+2026-02-20 19:40:46.123458: Controller activated.
+2026-02-20 19:40:46.477212: Typed text: Achcha, thik ache. Ekhon ami Bangla and English mix kore likhbo. Ki likhte hobe bolun to?
+2026-02-20 19:40:47.489447: Controller deactivated.
+2026-02-20 19:43:06.536202: Controller activated.
+2026-02-20 19:43:06.876353: Typed text: হ্যালো Jobair
+2026-02-20 19:43:07.873211: Controller deactivated.
+2026-02-20 19:51:20.071022: Controller activated.
+2026-02-20 19:51:21.074206: Controller deactivated.
+2026-02-20 19:51:31.969800: Controller activated.
+2026-02-20 19:51:32.987739: Controller deactivated.
+2026-02-20 19:51:40.237599: Controller activated.
+2026-02-20 19:51:41.224201: Controller deactivated.
+2026-02-20 19:51:43.554304: Controller activated.
+2026-02-20 19:51:44.556122: Controller deactivated.
+2026-02-21 19:23:30.817991: Controller activated.
+2026-02-21 19:23:31.817913: Controller deactivated.
+2026-02-21 19:27:14.099409: Controller activated.
+2026-02-21 19:27:14.429507: Typed text: youtube.com
+2026-02-21 19:27:15.432032: Controller deactivated.
+2026-02-21 19:27:15.643124: Controller activated.
+2026-02-21 19:27:15.882160: Pressed key enter
+2026-02-21 19:27:16.888429: Controller deactivated.
+2026-02-21 21:03:48.739253: Controller activated.
+2026-02-21 21:03:49.040765: Scrolled down
+2026-02-21 21:03:50.051469: Controller deactivated.
+2026-02-21 21:09:52.775837: Controller activated.
+2026-02-21 21:09:53.113746: Typed text: assistant
+2026-02-21 21:09:54.116398: Controller deactivated.
+2026-02-21 21:10:46.431136: Controller activated.
+2026-02-21 21:10:46.772959: Typed text: control pc and laptop
+2026-02-21 21:10:47.788862: Controller deactivated.
+2026-02-22 07:05:02.151108: Controller activated.
+2026-02-22 07:05:02.470976: Hotkey Win + D
+2026-02-22 07:05:03.466954: Controller deactivated.
+2026-02-22 07:19:43.720801: Controller activated.
+2026-02-22 07:19:44.730932: Controller deactivated.
+2026-02-22 07:19:46.580827: Controller activated.
+2026-02-22 07:19:47.592830: Controller deactivated.
+2026-02-23 12:04:04.107341: Controller activated.
+2026-02-23 12:04:04.514741: Typed text: youtube.com
+2026-02-23 12:04:05.511159: Controller deactivated.
+2026-02-23 12:04:06.255522: Controller activated.
+2026-02-23 12:04:06.458456: Pressed key enter
+2026-02-23 12:04:07.477218: Controller deactivated.
+2026-02-23 12:04:25.644234: Controller activated.
+2026-02-23 12:04:26.647405: Controller deactivated.
+2026-02-23 12:04:30.494274: Controller activated.
+2026-02-23 12:04:30.814279: Hotkey Ctrl + t
+2026-02-23 12:04:31.821412: Controller deactivated.
+2026-02-23 12:05:09.323967: Controller activated.
+2026-02-23 12:05:09.704383: Typed text: chatgpt.com
+2026-02-23 12:05:10.717488: Controller deactivated.
+2026-02-23 12:05:11.201145: Controller activated.
+2026-02-23 12:05:11.421435: Pressed key enter
+2026-02-23 12:05:12.422488: Controller deactivated.
+2026-02-23 18:56:51.598336: Controller activated.
+2026-02-23 18:56:51.940579: Typed text: কোনো রেসিপি
+2026-02-23 18:56:52.958642: Controller deactivated.
+2026-02-23 18:57:11.591037: Controller activated.
+2026-02-23 18:57:11.950589: Typed text: কোরে সে
+2026-02-23 18:57:12.951595: Controller deactivated.
+2026-02-23 18:57:27.578478: Controller activated.
+2026-02-23 18:57:27.942559: Typed text: করেছে
+2026-02-23 18:57:28.946461: Controller deactivated.
+2026-02-25 21:21:55.177630: Controller activated.
+2026-02-25 21:21:56.163642: Controller deactivated.
+2026-02-25 21:22:03.996909: Controller activated.
+2026-02-25 21:22:04.325743: Hotkey alt + space
+2026-02-25 21:22:05.351593: Controller deactivated.
+2026-02-25 21:22:05.887829: Controller activated.
+2026-02-25 21:22:06.103708: Pressed key n
+2026-02-25 21:22:07.105665: Controller deactivated.
+2026-02-25 21:22:52.081419: Controller activated.
+2026-02-25 21:22:52.396179: Hotkey alt + tab
+2026-02-25 21:22:53.416508: Controller deactivated.
+2026-02-25 21:23:08.798283: Controller activated.
+2026-02-25 21:23:09.024674: Pressed key tab
+2026-02-25 21:23:10.042150: Controller deactivated.
+2026-02-25 21:23:26.021254: Controller activated.
+2026-02-25 21:23:26.235585: Pressed key tab
+2026-02-25 21:23:27.244274: Controller deactivated.
+2026-02-25 21:23:32.830143: Controller activated.
+2026-02-25 21:23:33.048461: Pressed key tab
+2026-02-25 21:23:34.055187: Controller deactivated.
+2026-02-25 21:24:11.574209: Controller activated.
+2026-02-25 21:24:11.755497: Pressed key tab
+2026-02-25 21:24:12.743777: Controller deactivated.
+2026-02-25 21:24:18.267888: Controller activated.
+2026-02-25 21:24:18.462147: Pressed key tab
+2026-02-25 21:24:19.454306: Controller deactivated.
+2026-02-25 21:24:28.902349: Controller activated.
+2026-02-25 21:24:29.111531: Pressed key tab
+2026-02-25 21:24:30.139377: Controller deactivated.
+2026-02-25 21:24:31.018089: Controller activated.
+2026-02-25 21:24:31.245283: Pressed key tab
+2026-02-25 21:24:32.253500: Controller deactivated.
+2026-02-25 21:24:32.412379: Controller activated.
+2026-02-25 21:24:32.621180: Pressed key tab
+2026-02-25 21:24:33.625624: Controller deactivated.
+2026-02-25 21:24:33.776336: Controller activated.
+2026-02-25 21:24:33.957295: Pressed key tab
+2026-02-25 21:24:34.953150: Controller deactivated.
+2026-02-25 21:24:35.116344: Controller activated.
+2026-02-25 21:24:35.317300: Pressed key tab
+2026-02-25 21:24:36.325273: Controller deactivated.
+2026-02-25 21:24:38.569522: Controller activated.
+2026-02-25 21:24:38.765505: Pressed key enter
+2026-02-25 21:24:39.754266: Controller deactivated.
+2026-02-25 21:24:47.476925: Controller activated.
+2026-02-25 21:24:47.770108: Scrolled down
+2026-02-25 21:24:48.772295: Controller deactivated.
+2026-02-25 21:24:55.631347: Controller activated.
+2026-02-25 21:24:55.933426: Scrolled down
+2026-02-25 21:24:56.942681: Controller deactivated.
+2026-02-25 21:25:01.552262: Controller activated.
+2026-02-25 21:25:01.859137: Scrolled down
+2026-02-25 21:25:02.854039: Controller deactivated.
+2026-02-25 21:25:07.960802: Controller activated.
+2026-02-25 21:25:08.254204: Scrolled down
+2026-02-25 21:25:09.260829: Controller deactivated.
+2026-02-25 21:25:15.781252: Controller activated.
+2026-02-25 21:25:16.095025: Scrolled down
+2026-02-25 21:25:17.109246: Controller deactivated.
+2026-02-25 21:25:22.410034: Controller activated.
+2026-02-25 21:25:22.719858: Scrolled down
+2026-02-25 21:25:23.735434: Controller deactivated.
+2026-02-25 21:28:34.297973: Controller activated.
+2026-02-25 21:28:34.616521: Scrolled down
+2026-02-25 21:28:35.617528: Controller deactivated.
+2026-02-25 21:28:43.015069: Controller activated.
+2026-02-25 21:28:43.322466: Scrolled down
+2026-02-25 21:28:44.323929: Controller deactivated.
+2026-02-25 21:29:26.504270: Controller activated.
+2026-02-25 21:29:27.515445: Controller deactivated.
+2026-02-25 21:53:42.405465: Controller activated.
+2026-02-25 21:53:42.742472: Typed text: 1/720
+2026-02-25 21:53:43.747279: Controller deactivated.
+2026-02-25 21:53:50.878245: Controller activated.
+2026-02-25 21:53:51.175643: Typed text: 1/720
+2026-02-25 21:53:52.176370: Controller deactivated.
+2026-02-25 21:54:08.982890: Controller activated.
+2026-02-25 21:54:09.319347: Typed text: 1/720
+2026-02-25 21:54:10.324559: Controller deactivated.
+2026-02-25 22:29:15.422592: Controller activated.
+2026-02-25 22:29:16.410740: Controller deactivated.
+2026-02-25 22:49:49.008658: Controller activated.
+2026-02-25 22:54:31.911514: Controller activated.
+2026-02-25 23:08:56.173874: Controller activated.
+2026-02-25 23:08:56.475085: Hotkey control+a pressed
+2026-02-25 23:08:56.683536: Controller deactivated.
+2026-02-25 23:09:21.989382: Controller activated.
+2026-02-25 23:09:22.182834: Pressed f6
+2026-02-25 23:09:22.387230: Controller deactivated.
+2026-02-25 23:09:40.543021: Controller activated.
+2026-02-25 23:09:40.744805: Pressed f6
+2026-02-25 23:09:40.942039: Controller deactivated.
+2026-02-25 23:10:06.507886: Controller activated.
+2026-02-25 23:10:06.696205: Pressed f6
+2026-02-25 23:10:06.883627: Controller deactivated.
+2026-02-25 23:10:14.836932: Controller activated.
+2026-02-25 23:10:15.055875: Pressed f4
+2026-02-25 23:10:15.282826: Controller deactivated.
+2026-02-25 23:10:45.362666: Controller activated.
+2026-02-25 23:10:45.584244: Pressed backspace
+2026-02-25 23:10:45.786458: Controller deactivated.
+2026-02-25 23:10:53.432578: Controller activated.
+2026-02-25 23:10:53.762530: Hotkey control+z pressed
+2026-02-25 23:10:53.976614: Controller deactivated.
+2026-02-25 23:11:31.262388: Controller activated.
+2026-02-25 23:11:31.487346: Pressed f10
+2026-02-25 23:11:31.687267: Controller deactivated.
+2026-02-25 23:13:53.506173: Controller activated.
+2026-02-25 23:13:53.721690: Pressed f9
+2026-02-25 23:13:53.942819: Controller deactivated.
+2026-02-25 23:20:05.640329: Controller activated.
+2026-02-25 23:20:05.965327: Hotkey alt+f4 pressed
+2026-02-25 23:20:06.180266: Controller deactivated.
+2026-02-25 23:20:31.696745: Controller activated.
+2026-02-25 23:20:31.990083: Hotkey alt+f4 pressed
+2026-02-25 23:20:32.181894: Controller deactivated.
+2026-02-25 23:32:14.229702: Controller activated.
+2026-02-25 23:32:14.436785: Pressed F6
+2026-02-25 23:32:14.636802: Controller deactivated.
+2026-02-25 23:33:05.216586: Controller activated.
+2026-02-25 23:33:05.626237: All apps closed
+2026-02-25 23:33:05.801378: Controller deactivated.
+2026-02-25 23:33:21.805585: Controller activated.
+2026-02-25 23:33:22.239077: All apps closed
+2026-02-25 23:33:22.461387: Controller deactivated.
+2026-02-26 09:19:06.484004: Controller activated.
+2026-02-26 09:19:06.808547: Hotkey Control+t pressed
+2026-02-26 09:19:07.015424: Controller deactivated.
+2026-02-26 09:19:15.068734: Controller activated.
+2026-02-26 09:19:15.365674: Typed: YouTube.com
+2026-02-26 09:19:15.560436: Controller deactivated.
+2026-02-26 09:19:15.712231: Controller activated.
+2026-02-26 09:19:15.917065: Pressed Enter
+2026-02-26 09:19:16.115781: Controller deactivated.
+2026-02-26 09:19:45.617503: Controller activated.
+2026-02-26 09:19:45.831999: Pressed Tab
+2026-02-26 09:19:46.025453: Controller deactivated.
+2026-02-26 11:27:43.067957: Controller activated.
+2026-02-26 11:27:43.363988: Typed: youtube.com
+2026-02-26 11:27:43.566040: Controller deactivated.
+2026-02-26 11:27:44.311726: Controller activated.
+2026-02-26 11:27:44.523688: Pressed enter
+2026-02-26 11:27:44.731413: Controller deactivated.
+2026-02-26 11:28:07.364928: Controller activated.
+2026-02-26 11:28:07.668663: Scrolled down
+2026-02-26 11:28:07.872410: Controller deactivated.
+2026-02-26 11:29:08.671379: Controller activated.
+2026-02-26 11:29:08.986989: Hotkey win+c pressed
+2026-02-26 11:29:09.190949: Controller deactivated.
+2026-02-26 11:30:24.940645: Controller activated.
+2026-02-26 11:30:25.134372: Pressed enter
+2026-02-26 11:30:25.342582: Controller deactivated.
+2026-02-26 11:30:32.308617: Controller activated.
+2026-02-26 11:30:32.624799: Scrolled down
+2026-02-26 11:30:32.832319: Controller deactivated.
+2026-02-26 11:30:37.049268: Controller activated.
+2026-02-26 11:30:37.334286: Scrolled down
+2026-02-26 11:30:37.532171: Controller deactivated.
+2026-02-26 11:30:41.776361: Controller activated.
+2026-02-26 11:30:42.091075: Scrolled down
+2026-02-26 11:30:42.308791: Controller deactivated.
+2026-02-26 11:30:55.633327: Controller activated.
+2026-02-26 11:30:55.932690: Scrolled down
+2026-02-26 11:30:56.130617: Controller deactivated.
+2026-02-26 11:31:11.105921: Controller activated.
+2026-02-26 11:31:11.422438: Scrolled down
+2026-02-26 11:31:11.629638: Controller deactivated.
+2026-02-26 11:31:16.097604: Controller activated.
+2026-02-26 11:31:16.391771: Scrolled down
+2026-02-26 11:31:16.589252: Controller deactivated.
+2026-02-26 11:31:21.318839: Controller activated.
+2026-02-26 11:31:21.608354: Scrolled down
+2026-02-26 11:31:21.828658: Controller deactivated.
+2026-02-26 11:31:38.053520: Controller activated.
+2026-02-26 11:31:38.244631: Pressed tab
+2026-02-26 11:31:38.429251: Controller deactivated.
+2026-02-26 11:31:49.550474: Controller activated.
+2026-02-26 11:31:49.740862: Pressed tab
+2026-02-26 11:31:49.931421: Controller deactivated.
+2026-02-26 11:31:59.526106: Controller activated.
+2026-02-26 11:31:59.733515: Pressed tab
+2026-02-26 11:31:59.933212: Controller deactivated.
+2026-02-26 11:32:03.929735: Controller activated.
+2026-02-26 11:32:04.132834: Pressed tab
+2026-02-26 11:32:04.331927: Controller deactivated.
+2026-02-26 11:32:14.287125: Controller activated.
+2026-02-26 11:32:14.606385: Typed: এম জো গেমস
+2026-02-26 11:32:14.808040: Controller deactivated.
+2026-02-26 12:05:56.291472: Controller activated.
+2026-02-26 12:05:56.633940: Typed: youtube.com
+2026-02-26 12:05:56.823519: Controller deactivated.
+2026-02-26 12:05:58.084930: Controller activated.
+2026-02-26 12:05:58.271099: Pressed enter
+2026-02-26 12:05:58.461477: Controller deactivated.
+2026-02-26 12:06:14.376098: Controller activated.
+2026-02-26 12:06:14.672063: Scrolled down
+2026-02-26 12:06:14.872464: Controller deactivated.
+2026-02-26 12:06:18.155926: Controller activated.
+2026-02-26 12:06:18.474338: Scrolled down
+2026-02-26 12:06:18.669909: Controller deactivated.
+2026-02-26 12:06:36.173279: Controller activated.
+2026-02-26 12:06:36.473223: Scrolled down
+2026-02-26 12:06:36.719584: Controller deactivated.
+2026-02-26 12:06:40.030638: Controller activated.
+2026-02-26 12:06:40.329752: Scrolled down
+2026-02-26 12:06:40.532094: Controller deactivated.
+2026-02-28 23:01:08.072293: Controller activated.
+2026-02-28 23:01:08.418349: Typed: বা
+2026-02-28 23:01:08.632528: Controller deactivated.
+2026-02-28 23:01:37.356464: Controller activated.
+2026-02-28 23:01:37.683397: Typed: বা
+2026-02-28 23:01:37.878017: Controller deactivated.
+2026-02-28 23:02:53.352983: Controller activated.
+2026-02-28 23:02:53.674433: Typed: এই টেক্সটা এই ওয়েবসাইট নিয়ে
+2026-02-28 23:02:53.873306: Controller deactivated.
+2026-02-28 23:03:34.280650: Controller activated.
+2026-02-28 23:03:34.620739: Typed: জা
+2026-02-28 23:03:34.830800: Controller deactivated.
+2026-02-28 23:03:50.960678: Controller activated.
+2026-02-28 23:03:51.272638: Typed: জ আকার জা জা জা
+2026-02-28 23:03:51.463020: Controller deactivated.
+2026-02-28 23:04:03.028918: Controller activated.
+2026-02-28 23:04:03.330857: Typed: জ্বা
+2026-02-28 23:04:03.533965: Controller deactivated.
+2026-02-28 23:04:33.218481: Controller activated.
+2026-02-28 23:04:33.536401: Typed: যার
+2026-02-28 23:04:33.737615: Controller deactivated.
+2026-02-28 23:05:02.732567: Controller activated.
+2026-02-28 23:05:03.036467: Typed: বানিয়া সে
+2026-02-28 23:05:03.228557: Controller deactivated.
+2026-02-28 23:05:19.764450: Controller activated.
+2026-02-28 23:05:20.095950: Typed: বানিয়া সে
+2026-02-28 23:05:20.308595: Controller deactivated.
+2026-02-28 23:05:26.988059: Controller activated.
+2026-02-28 23:05:27.312910: Typed: বানিয়া সেনা বানিয়া সে
+2026-02-28 23:05:27.514330: Controller deactivated.
+2026-02-28 23:05:43.170442: Controller activated.
+2026-02-28 23:05:43.498107: Typed: বানিয়া সে সে স বানিয়া সে দই ইন্টারনশন
+2026-02-28 23:05:43.698171: Controller deactivated.
+2026-02-28 23:05:54.548285: Controller activated.
+2026-02-28 23:05:54.882728: Typed: বানিয়া সে
+2026-02-28 23:05:55.089296: Controller deactivated.
+2026-02-28 23:06:08.708231: Controller activated.
+2026-02-28 23:06:09.035226: Typed: কোরেস্ট
+2026-02-28 23:06:09.234244: Controller deactivated.
+2026-02-28 23:06:18.270038: Controller activated.
+2026-02-28 23:06:18.600395: Typed: কোরেসে
+2026-02-28 23:06:18.797955: Controller deactivated.
+2026-02-28 23:06:24.752872: Controller activated.
+2026-02-28 23:06:25.121887: Typed: কোরেসি কোরেসি
+2026-02-28 23:06:25.334352: Controller deactivated.
+2026-02-28 23:06:31.327936: Controller activated.
+2026-02-28 23:06:31.682468: Typed: কোরেশিনা করেছে স (আঃ) কবিতা
+2026-02-28 23:06:31.901347: Controller deactivated.
+2026-02-28 23:06:43.546210: Controller activated.
+2026-02-28 23:06:43.844548: Typed: করেছে করেছে না
+2026-02-28 23:06:44.037134: Controller deactivated.
+2026-02-28 23:06:46.188027: Controller activated.
+2026-02-28 23:06:46.517934: Typed: কোরে সে
+2026-02-28 23:06:46.731565: Controller deactivated.
+2026-02-28 23:07:55.873191: Controller activated.
+2026-02-28 23:07:56.187774: Typed: এই
+2026-02-28 23:07:56.397540: Controller deactivated.
+2026-02-28 23:08:19.535461: Controller activated.
+2026-02-28 23:08:19.850491: Typed: টান
+2026-02-28 23:08:20.034032: Controller deactivated.
+2026-02-28 23:08:29.998397: Controller activated.
+2026-02-28 23:08:30.333805: Typed: এখন
+2026-02-28 23:08:30.536347: Controller deactivated.
+2026-02-28 23:38:27.608914: Controller activated.
+2026-02-28 23:38:27.950675: Typed: জাগা
+2026-02-28 23:38:28.157279: Controller deactivated.
+2026-03-02 21:33:52.988671: Controller activated.
+2026-03-02 21:33:53.358997: Typed: The sample space (S) is the set of all possible outcomes, which is {1, 2, 3, 4, 5, 6}
+2026-03-02 21:33:53.561220: Controller deactivated.
+2026-03-02 21:34:22.297910: Controller activated.
+2026-03-02 21:34:22.659209: Typed: The sample space for the event of landing on a prime number is {2, 3, 5}.
+2026-03-02 21:34:22.862578: Controller deactivated.
+2026-03-02 21:35:05.846658: Controller activated.
+2026-03-02 21:35:06.218624: Typed: The sample space for the baseball team uniforms (shirts, pants) is: (Blue, Blue), (Blue, White), (White, Blue), (White, White).
+2026-03-02 21:35:06.422932: Controller deactivated.
+2026-03-02 21:36:33.586483: Controller activated.
+2026-03-02 21:36:33.938841: Typed: The number of possible outcomes is calculated by multiplying the number of choices for each category: Main Dish (3) * Side Dish (4) * Vegetable (2) * Salad (2) * Salad Dressing (3) * Dessert (2) * Drink (3) = 864.
+2026-03-02 21:36:34.136395: Controller deactivated.
+2026-03-02 21:38:14.661181: Controller activated.
+2026-03-02 21:38:15.021378: Typed: For a fair die rolled once, A (even number) = {2, 4, 6} and B (number >= 4) = {4, 5, 6}. Therefore, A ∩ B = {4, 6}.
+2026-03-02 21:38:15.227162: Controller deactivated.
+2026-03-02 21:39:07.565687: Controller activated.
+2026-03-02 21:39:07.945741: Typed: a. C = {5, 10, 15, 20}
+2026-03-02 21:39:08.146048: Controller deactivated.
+2026-03-02 21:39:28.665754: Controller activated.
+2026-03-02 21:39:29.051940: Typed: b. D = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11}
+2026-03-02 21:39:29.245620: Controller deactivated.
+2026-03-02 21:39:46.649235: Controller activated.
+2026-03-02 21:39:47.031505: Typed: c. C ∪ D = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 15, 20}
+2026-03-02 21:39:47.229875: Controller deactivated.
+2026-03-02 21:40:29.115818: Controller activated.
+2026-03-02 21:40:29.490071: Typed: The probability of not landing on 5 is 5/6.
+2026-03-02 21:40:29.691853: Controller deactivated.
+2026-03-02 21:41:09.269921: Controller activated.
+2026-03-02 21:41:09.645561: Typed: The probability that the Geometry textbook will be first and the Chemistry textbook will be second is 1/30.
+2026-03-02 21:41:09.845158: Controller deactivated.
+2026-03-02 21:42:18.845195: Controller activated.
+2026-03-02 21:42:21.115197: Typed: The probability of generating the specific 7-digit number 222-3357 from the given digits is 1/420.
+2026-03-02 21:42:21.310872: Controller deactivated.
+2026-03-02 21:43:14.709661: Controller activated.
+2026-03-02 21:43:15.034827: Typed: ANS. The probability is 1/C(15, 9) = 1/5005.
+2026-03-02 21:43:15.246295: Controller deactivated.
+2026-03-02 23:20:48.327353: Controller activated.
+2026-03-02 23:20:48.655616: Typed: whatsapp.com
+2026-03-02 23:20:48.850428: Controller deactivated.
+2026-03-02 23:20:49.304528: Controller activated.
+2026-03-02 23:20:49.521446: Pressed enter
+2026-03-02 23:20:49.723155: Controller deactivated.
+2026-03-21 11:58:41.361989: Controller activated.
+2026-03-21 11:58:41.673516: Typed: apploprobharat.netlify.app
+2026-03-21 11:58:41.875050: Controller deactivated.
+2026-03-21 11:59:02.066832: Controller activated.
+2026-03-21 11:59:02.381640: Hotkey Control+A pressed
+2026-03-21 11:59:02.606521: Controller deactivated.
+2026-03-21 11:59:05.616665: Controller activated.
+2026-03-21 11:59:05.798727: Controller deactivated.
+2026-03-21 11:59:12.422880: Controller activated.
+2026-03-21 11:59:12.616627: Pressed backspace
+2026-03-21 11:59:12.816910: Controller deactivated.
+2026-03-21 11:59:24.763047: Controller activated.
+2026-03-21 11:59:25.071683: Typed: applo.netlify.app
+2026-03-21 11:59:25.273177: Controller deactivated.
+2026-03-21 11:59:36.017768: Controller activated.
+2026-03-21 11:59:36.317402: Hotkey control+a pressed
+2026-03-21 11:59:36.511782: Controller deactivated.
+2026-03-21 11:59:37.203555: Controller activated.
+2026-03-21 11:59:37.411303: Pressed backspace
+2026-03-21 11:59:37.614498: Controller deactivated.
+2026-03-21 11:59:47.051703: Controller activated.
+2026-03-21 11:59:47.371284: Typed: apploprobharat.vercel.app
+2026-03-21 11:59:47.568500: Controller deactivated.
+2026-03-21 12:00:48.261050: Controller activated.
+2026-03-21 12:00:48.563929: Typed: apploprobharat.vercel.app
+2026-03-21 12:00:48.771269: Controller deactivated.
+2026-03-21 12:00:49.161081: Controller activated.
+2026-03-21 12:00:49.370918: Pressed enter
+2026-03-21 12:00:49.572847: Controller deactivated.
+2026-03-21 12:01:05.442373: Controller activated.
+2026-03-21 12:01:05.754266: Hotkey control+a pressed
+2026-03-21 12:01:05.961055: Controller deactivated.
+2026-03-21 12:01:10.962729: Controller activated.
+2026-03-21 12:01:11.171277: Pressed backspace
+2026-03-21 12:01:11.371468: Controller deactivated.
+2026-03-21 12:01:12.094077: Controller activated.
+2026-03-21 12:01:12.415182: Typed: apploprobharat.netlify.app
+2026-03-21 12:01:12.613674: Controller deactivated.
+2026-03-21 12:01:29.091180: Controller activated.
+2026-03-21 12:01:29.415419: Hotkey control+a pressed
+2026-03-21 12:01:29.615436: Controller deactivated.
+2026-03-21 12:01:34.161054: Controller activated.
+2026-03-21 12:01:34.372987: Pressed backspace
+2026-03-21 12:01:34.571039: Controller deactivated.
+2026-03-21 12:01:34.992216: Controller activated.
+2026-03-21 12:01:35.315058: Typed: apploprobharat.netlify.app
+2026-03-21 12:01:35.511130: Controller deactivated.
+2026-03-21 12:04:51.173345: Controller activated.
+2026-03-21 12:04:51.470083: Typed: apploprobharat.netlify.app
+2026-03-21 12:04:51.670532: Controller deactivated.
+2026-03-21 12:04:52.070883: Controller activated.
+2026-03-21 12:04:52.290727: Pressed enter
+2026-03-21 12:04:52.473105: Controller deactivated.
+2026-03-21 12:05:32.337709: Controller activated.
+2026-03-21 12:05:32.666323: Typed: https://applopro.vercel.app/
+2026-03-21 12:05:32.873722: Controller deactivated.
+2026-03-21 12:05:33.330086: Controller activated.
+2026-03-21 12:05:33.520256: Pressed enter
+2026-03-21 12:05:33.723573: Controller deactivated.
+2026-03-21 12:05:48.794076: Controller activated.
+2026-03-21 12:05:49.110161: Typed: https://applopro.vercel.app/
+2026-03-21 12:05:49.313522: Controller deactivated.
+2026-03-21 12:05:49.751653: Controller activated.
+2026-03-21 12:05:49.959921: Pressed enter
+2026-03-21 12:05:50.166871: Controller deactivated.
+2026-03-21 12:06:15.600078: Controller activated.
+2026-03-21 12:06:15.909985: Typed: https://applopro.vercel.app/
+2026-03-21 12:06:16.115331: Controller deactivated.
+2026-03-21 12:06:16.554597: Controller activated.
+2026-03-21 12:06:16.755950: Pressed enter
+2026-03-21 12:06:16.961915: Controller deactivated.
+2026-03-21 12:07:26.789857: Controller activated.
+2026-03-21 12:07:26.983743: Opened Start Menu
+2026-03-21 12:07:27.173870: Controller deactivated.
+2026-03-21 12:07:31.989897: Controller activated.
+2026-03-21 12:07:32.309717: Typed: Chrome
+2026-03-21 12:07:32.509502: Controller deactivated.
+2026-03-21 12:07:33.121155: Controller activated.
+2026-03-21 12:07:33.309180: Pressed enter
+2026-03-21 12:07:33.509552: Controller deactivated.
+2026-03-21 12:07:33.981469: Controller activated.
+2026-03-21 12:07:34.303589: Typed: https://applopro.vercel.app/
+2026-03-21 12:07:34.487358: Controller deactivated.
+2026-03-21 12:07:35.013446: Controller activated.
+2026-03-21 12:07:35.213537: Pressed enter
+2026-03-21 12:07:35.412512: Controller deactivated.
+2026-03-21 12:08:19.194372: Controller activated.
+2026-03-21 12:08:19.514019: Typed: https://applopro.vercel.app/
+2026-03-21 12:08:19.719217: Controller deactivated.
+2026-03-21 12:08:20.191362: Controller activated.
+2026-03-21 12:08:20.409678: Pressed enter
+2026-03-21 12:08:20.609347: Controller deactivated.
+2026-03-21 12:09:07.833456: Controller activated.
+2026-03-21 12:09:08.139063: Typed: https://applopro.vercel.app/
+2026-03-21 12:09:08.329336: Controller deactivated.
+2026-03-21 12:09:08.761280: Controller activated.
+2026-03-21 12:09:08.972547: Pressed enter
+2026-03-21 12:09:09.171015: Controller deactivated.
+2026-03-21 12:09:44.632981: Controller activated.
+2026-03-21 12:09:44.815207: Opened Start Menu
+2026-03-21 12:09:45.017434: Controller deactivated.
+2026-03-21 12:09:50.806935: Controller activated.
+2026-03-21 12:09:51.118969: Typed: Chrome
+2026-03-21 12:09:51.311411: Controller deactivated.
+2026-03-21 12:09:51.936630: Controller activated.
+2026-03-21 12:09:52.131195: Pressed enter
+2026-03-21 12:09:52.314941: Controller deactivated.
+2026-03-21 12:09:52.999095: Controller activated.
+2026-03-21 12:09:53.235113: Opened Start Menu
+2026-03-21 12:09:53.421128: Controller deactivated.
+2026-03-21 12:09:54.278804: Controller activated.
+2026-03-21 12:09:54.608743: Typed: Chrome
+2026-03-21 12:09:54.816393: Controller deactivated.
+2026-03-21 12:09:55.998843: Controller activated.
+2026-03-21 12:09:56.199136: Pressed enter
+2026-03-21 12:09:56.410854: Controller deactivated.
+2026-03-21 12:09:57.121997: Controller activated.
+2026-03-21 12:09:57.423623: Typed: https://applopro.vercel.app/
+2026-03-21 12:09:57.608868: Controller deactivated.
+2026-03-21 12:09:58.301030: Controller activated.
+2026-03-21 12:09:58.508665: Pressed enter
+2026-03-21 12:09:58.703508: Controller deactivated.
+2026-03-21 12:10:45.234596: Controller activated.
+2026-03-21 12:10:45.420805: Opened Start Menu
+2026-03-21 12:10:45.609013: Controller deactivated.
+2026-03-21 12:10:46.338696: Controller activated.
+2026-03-21 12:10:46.673380: Typed: App Store
+2026-03-21 12:10:46.874530: Controller deactivated.
+2026-03-21 12:10:47.478698: Controller activated.
+2026-03-21 12:10:47.672907: Pressed enter
+2026-03-21 12:10:47.875900: Controller deactivated.
+2026-03-21 12:11:38.838457: Controller activated.
+2026-03-21 12:11:39.169850: Typed: https://applopro.vercel.app/
+2026-03-21 12:11:39.374086: Controller deactivated.
+2026-03-21 12:12:27.645168: Controller activated.
+2026-03-21 12:12:27.830645: Opened Start Menu
+2026-03-21 12:12:28.018274: Controller deactivated.
+2026-03-21 12:12:28.564083: Controller activated.
+2026-03-21 12:12:28.874698: Typed: App Store
+2026-03-21 12:12:29.068224: Controller deactivated.
+2026-03-21 12:12:29.718448: Controller activated.
+2026-03-21 12:12:29.914151: Pressed enter
+2026-03-21 12:12:30.111756: Controller deactivated.
+2026-03-21 12:12:48.388367: Controller activated.
+2026-03-21 12:12:48.608151: Opened Start Menu
+2026-03-21 12:12:48.813226: Controller deactivated.
+2026-03-21 12:13:12.533658: Controller activated.
+2026-03-21 12:13:12.724322: Opened Start Menu
+2026-03-21 12:13:12.914125: Controller deactivated.
+2026-03-21 12:13:21.415756: Controller activated.
+2026-03-21 12:13:21.722590: Typed: Chrome
+2026-03-21 12:13:21.911593: Controller deactivated.
+2026-03-21 12:13:22.748304: Controller activated.
+2026-03-21 12:13:22.974437: Pressed enter
+2026-03-21 12:13:23.170441: Controller deactivated.
+2026-03-21 12:13:23.782526: Controller activated.
+2026-03-21 12:13:24.109997: Typed: apploprobharat.netlify.app
+2026-03-21 12:13:24.311999: Controller deactivated.
+2026-03-21 12:13:24.848102: Controller activated.
+2026-03-21 12:13:25.052544: Pressed enter
+2026-03-21 12:13:25.261749: Controller deactivated.
+2026-03-21 12:14:07.968169: Controller activated.
+2026-03-21 12:14:08.171944: Opened Start Menu
+2026-03-21 12:14:08.368021: Controller deactivated.
+2026-03-21 12:14:09.037815: Controller activated.
+2026-03-21 12:14:09.381467: Typed: Chrome
+2026-03-21 12:14:09.571458: Controller deactivated.
+2026-03-21 12:14:10.096288: Controller activated.
+2026-03-21 12:14:10.314609: Pressed enter
+2026-03-21 12:14:10.509881: Controller deactivated.
+2026-03-21 12:14:11.234101: Controller activated.
+2026-03-21 12:14:11.454430: Opened Start Menu
+2026-03-21 12:14:11.669534: Controller deactivated.
+2026-03-21 12:14:12.204009: Controller activated.
+2026-03-21 12:14:12.507691: Typed: Chrome
+2026-03-21 12:14:12.702442: Controller deactivated.
+2026-03-21 12:14:13.240933: Controller activated.
+2026-03-21 12:14:13.421061: Pressed enter
+2026-03-21 12:14:13.607560: Controller deactivated.
+2026-03-21 12:14:14.240036: Controller activated.
+2026-03-21 12:14:14.561265: Typed: apploprobharat.netlify.app
+2026-03-21 12:14:14.764105: Controller deactivated.
+2026-03-21 12:14:15.297659: Controller activated.
+2026-03-21 12:14:15.510617: Pressed enter
+2026-03-21 12:14:15.707949: Controller deactivated.
+2026-03-21 12:15:01.447542: Controller activated.
+2026-03-21 12:15:01.659882: Opened Start Menu
+2026-03-21 12:15:01.873089: Controller deactivated.
+2026-03-21 12:15:02.530360: Controller activated.
+2026-03-21 12:15:02.833076: Typed: Chrome
+2026-03-21 12:15:03.015658: Controller deactivated.
+2026-03-21 12:15:04.019089: Controller activated.
+2026-03-21 12:15:04.211785: Pressed enter
+2026-03-21 12:15:04.410794: Controller deactivated.
+2026-03-21 12:15:05.235920: Controller activated.
+2026-03-21 12:15:05.421581: Opened Start Menu
+2026-03-21 12:15:05.609700: Controller deactivated.
+2026-03-21 12:15:06.754134: Controller activated.
+2026-03-21 12:15:07.076230: Typed: Chrome
+2026-03-21 12:15:07.267918: Controller deactivated.
+2026-03-21 12:15:08.025829: Controller activated.
+2026-03-21 12:15:08.224809: Pressed enter
+2026-03-21 12:15:08.417954: Controller deactivated.
+2026-03-21 12:15:09.052483: Controller activated.
+2026-03-21 12:15:09.370744: Typed: https://applopro.vercel.app/
+2026-03-21 12:15:09.571734: Controller deactivated.
+2026-03-21 12:15:10.378484: Controller activated.
+2026-03-21 12:15:10.572253: Pressed enter
+2026-03-21 12:15:10.770843: Controller deactivated.
+2026-03-21 12:16:25.967645: Controller activated.
+2026-03-21 12:16:26.173807: Opened Start Menu
+2026-03-21 12:16:26.377626: Controller deactivated.
+2026-03-21 12:16:27.173669: Controller activated.
+2026-03-21 12:16:27.472564: Typed: Chrome
+2026-03-21 12:16:27.670830: Controller deactivated.
+2026-03-21 12:16:28.617424: Controller activated.
+2026-03-21 12:16:28.817375: Pressed enter
+2026-03-21 12:16:29.009670: Controller deactivated.
+2026-03-21 12:16:29.537345: Controller activated.
+2026-03-21 12:16:29.785464: Opened Start Menu
+2026-03-21 12:16:29.969756: Controller deactivated.
+2026-03-21 12:16:30.632390: Controller activated.
+2026-03-21 12:16:30.947472: Typed: Chrome
+2026-03-21 12:16:31.163578: Controller deactivated.
+2026-03-21 12:16:31.836198: Controller activated.
+2026-03-21 12:16:32.017260: Pressed enter
+2026-03-21 12:16:32.214467: Controller deactivated.
+2026-03-21 12:16:32.949694: Controller activated.
+2026-03-21 12:16:33.264119: Typed: https://bizmasterpro.netlify.app/
+2026-03-21 12:16:33.470451: Controller deactivated.
+2026-03-21 12:16:34.157396: Controller activated.
+2026-03-21 12:16:34.371342: Pressed enter
+2026-03-21 12:16:34.571974: Controller deactivated.
+2026-03-21 12:16:44.201253: Controller activated.
+2026-03-21 12:16:44.414739: Opened Start Menu
+2026-03-21 12:16:44.614058: Controller deactivated.
+2026-03-21 12:16:45.172354: Controller activated.
+2026-03-21 12:16:45.474246: Typed: Chrome
+2026-03-21 12:16:45.671757: Controller deactivated.
+2026-03-21 12:16:46.844083: Controller activated.
+2026-03-21 12:16:47.067550: Pressed enter
+2026-03-21 12:16:47.272236: Controller deactivated.
+2026-03-21 12:16:47.845944: Controller activated.
+2026-03-21 12:16:48.053493: Opened Start Menu
+2026-03-21 12:16:48.287857: Controller deactivated.
+2026-03-21 12:16:48.823782: Controller activated.
+2026-03-21 12:16:49.165518: Typed: Chrome
+2026-03-21 12:16:49.371510: Controller deactivated.
+2026-03-21 12:16:49.932953: Controller activated.
+2026-03-21 12:16:50.117643: Pressed enter
+2026-03-21 12:16:50.315809: Controller deactivated.
+2026-03-21 12:16:50.975545: Controller activated.
+2026-03-21 12:16:51.298013: Typed: apploprobharat.netlify.app
+2026-03-21 12:16:51.501643: Controller deactivated.
+2026-03-21 12:16:52.131222: Controller activated.
+2026-03-21 12:16:52.322194: Pressed enter
+2026-03-21 12:16:52.511601: Controller deactivated.
+2026-03-21 12:17:39.667010: Controller activated.
+2026-03-21 12:17:39.872208: Opened Start Menu
+2026-03-21 12:17:40.076199: Controller deactivated.
+2026-03-21 12:17:40.776854: Controller activated.
+2026-03-21 12:17:41.102466: Typed: Chrome
+2026-03-21 12:17:41.298781: Controller deactivated.
+2026-03-21 12:17:41.911928: Controller activated.
+2026-03-21 12:17:42.111923: Pressed enter
+2026-03-21 12:17:42.317395: Controller deactivated.
+2026-03-21 12:17:42.929557: Controller activated.
+2026-03-21 12:17:43.109183: Opened Start Menu
+2026-03-21 12:17:43.308632: Controller deactivated.
+2026-03-21 12:17:44.217127: Controller activated.
+2026-03-21 12:17:44.518590: Typed: Chrome
+2026-03-21 12:17:44.715039: Controller deactivated.
+2026-03-21 12:17:45.694249: Controller activated.
+2026-03-21 12:17:45.910072: Pressed enter
+2026-03-21 12:17:46.110627: Controller deactivated.
+2026-03-21 12:17:46.848551: Controller activated.
+2026-03-21 12:17:47.167065: Typed: https://applopro.vercel.app/
+2026-03-21 12:17:47.366970: Controller deactivated.
+2026-03-21 12:17:48.405157: Controller activated.
+2026-03-21 12:17:48.611841: Pressed enter
+2026-03-21 12:17:48.811752: Controller deactivated.
+2026-03-21 12:17:58.791808: Controller activated.
+2026-03-21 12:17:59.004718: Opened Start Menu
+2026-03-21 12:17:59.208170: Controller deactivated.
+2026-03-21 12:17:59.847264: Controller activated.
+2026-03-21 12:18:00.206994: Typed: Chrome
+2026-03-21 12:18:00.409515: Controller deactivated.
+2026-03-21 12:18:01.211343: Controller activated.
+2026-03-21 12:18:01.413107: Pressed enter
+2026-03-21 12:18:01.609117: Controller deactivated.
+2026-03-21 12:18:02.247108: Controller activated.
+2026-03-21 12:18:02.470884: Opened Start Menu
+2026-03-21 12:18:02.671070: Controller deactivated.
+2026-03-21 12:18:03.278690: Controller activated.
+2026-03-21 12:18:03.598978: Typed: Chrome
+2026-03-21 12:18:03.813735: Controller deactivated.
+2026-03-21 12:18:04.482136: Controller activated.
+2026-03-21 12:18:04.710186: Pressed enter
+2026-03-21 12:18:04.913112: Controller deactivated.
+2026-03-21 12:18:05.612434: Controller activated.
+2026-03-21 12:18:05.909211: Typed: https://bizmasterpro.netlify.app/
+2026-03-21 12:18:06.113179: Controller deactivated.
+2026-03-21 12:18:06.781446: Controller activated.
+2026-03-21 12:18:06.973897: Pressed enter
+2026-03-21 12:18:07.172496: Controller deactivated.
+2026-03-21 12:19:19.062919: Controller activated.
+2026-03-21 12:19:19.267027: Opened Start Menu
+2026-03-21 12:19:19.470861: Controller deactivated.
+2026-03-21 12:19:20.056801: Controller activated.
+2026-03-21 12:19:20.374693: Typed: SuperBase Studio
+2026-03-21 12:19:20.576975: Controller deactivated.
+2026-03-21 12:19:21.246637: Controller activated.
+2026-03-21 12:19:21.439731: Pressed enter
+2026-03-21 12:19:21.631080: Controller deactivated.
+2026-03-21 12:19:33.869031: Controller activated.
+2026-03-21 12:19:34.054990: Opened Start Menu
+2026-03-21 12:19:34.269803: Controller deactivated.
+2026-03-21 12:19:36.886835: Controller activated.
+2026-03-21 12:19:37.218743: Typed: Superbase
+2026-03-21 12:19:37.406792: Controller deactivated.
+2026-03-21 12:19:38.278866: Controller activated.
+2026-03-21 12:19:38.474906: Pressed enter
+2026-03-21 12:19:38.668115: Controller deactivated.
+2026-03-21 12:19:59.848980: Controller activated.
+2026-03-21 12:20:00.066949: Opened Start Menu
+2026-03-21 12:20:00.280641: Controller deactivated.
+2026-03-21 12:20:02.258221: Controller activated.
+2026-03-21 12:20:02.571707: Typed: Superbase
+2026-03-21 12:20:02.769520: Controller deactivated.
+2026-03-21 12:20:29.206412: Controller activated.
+2026-03-21 12:20:29.416164: Opened Start Menu
+2026-03-21 12:20:29.612612: Controller deactivated.
+2026-03-21 12:20:32.636801: Controller activated.
+2026-03-21 12:20:32.970818: Typed: Superbase
+2026-03-21 12:20:33.170468: Controller deactivated.
+2026-03-21 12:20:33.804492: Controller activated.
+2026-03-21 12:20:34.012243: Pressed enter
+2026-03-21 12:20:34.208275: Controller deactivated.
+2026-03-21 12:20:50.756472: Controller activated.
+2026-03-21 12:20:50.966395: Opened Start Menu
+2026-03-21 12:20:51.170503: Controller deactivated.
+2026-03-21 12:20:54.923854: Controller activated.
+2026-03-21 12:20:55.219636: Typed: Superbase
+2026-03-21 12:20:55.410909: Controller deactivated.
+2026-03-21 12:20:55.998179: Controller activated.
+2026-03-21 12:20:56.216512: Pressed enter
+2026-03-21 12:20:56.406580: Controller deactivated.
+2026-03-21 12:21:19.576295: Controller activated.
+2026-03-21 12:21:19.770202: Opened Start Menu
+2026-03-21 12:21:19.966208: Controller deactivated.
+2026-03-21 12:21:20.656426: Controller activated.
+2026-03-21 12:21:20.971477: Typed: Superbase
+2026-03-21 12:21:21.172805: Controller deactivated.
+2026-03-21 12:21:22.191434: Controller activated.
+2026-03-21 12:21:22.413653: Pressed enter
+2026-03-21 12:21:22.620719: Controller deactivated.
+2026-03-21 12:21:34.588924: Controller activated.
+2026-03-21 12:21:34.796162: Opened Start Menu
+2026-03-21 12:21:34.988217: Controller deactivated.
+2026-03-21 12:21:38.546165: Controller activated.
+2026-03-21 12:21:38.870522: Typed: Superbase
+2026-03-21 12:21:39.059554: Controller deactivated.
+2026-03-21 12:21:39.616266: Controller activated.
+2026-03-21 12:21:39.811395: Pressed enter
+2026-03-21 12:21:40.016209: Controller deactivated.
+2026-03-21 12:22:08.756196: Controller activated.
+2026-03-21 12:22:08.968029: Opened Start Menu
+2026-03-21 12:22:09.169748: Controller deactivated.
+2026-03-21 12:22:09.785953: Controller activated.
+2026-03-21 12:22:10.115900: Typed: Superbase
+2026-03-21 12:22:10.310357: Controller deactivated.
+2026-03-21 12:22:10.876292: Controller activated.
+2026-03-21 12:22:11.071362: Pressed enter
+2026-03-21 12:22:11.265925: Controller deactivated.
+2026-03-21 12:22:35.969955: Controller activated.
+2026-03-21 12:22:36.270532: Typed: SUPE
+2026-03-21 12:22:36.469986: Controller deactivated.
+2026-03-21 12:23:02.902191: Controller activated.
+2026-03-21 12:23:03.115926: Opened Start Menu
+2026-03-21 12:23:03.312659: Controller deactivated.
+2026-03-21 12:23:07.889406: Controller activated.
+2026-03-21 12:23:08.210768: Typed: SUPEABASE
+2026-03-21 12:23:08.408189: Controller deactivated.
+2026-03-21 12:23:09.080033: Controller activated.
+2026-03-21 12:23:09.269492: Pressed enter
+2026-03-21 12:23:09.470502: Controller deactivated.
+2026-03-21 12:23:35.838212: Controller activated.
+2026-03-21 12:23:36.015620: Opened Start Menu
+2026-03-21 12:23:36.213069: Controller deactivated.
+2026-03-21 12:23:37.010183: Controller activated.
+2026-03-21 12:23:37.329061: Typed: SUPEABASE
+2026-03-21 12:23:37.517496: Controller deactivated.
+2026-03-21 12:23:38.165146: Controller activated.
+2026-03-21 12:23:38.365933: Pressed enter
+2026-03-21 12:23:38.567671: Controller deactivated.
+2026-03-21 12:23:54.831389: Controller activated.
+2026-03-21 12:23:55.020562: Opened Start Menu
+2026-03-21 12:23:55.211820: Controller deactivated.
+2026-03-21 12:23:56.883576: Controller activated.
+2026-03-21 12:23:57.221693: Typed: Superbase
+2026-03-21 12:23:57.409641: Controller deactivated.
+2026-03-21 12:23:58.167797: Controller activated.
+2026-03-21 12:23:58.371808: Pressed enter
+2026-03-21 12:23:58.567262: Controller deactivated.
+2026-03-21 12:24:18.934608: Controller activated.
+2026-03-21 12:24:19.149702: Opened Start Menu
+2026-03-21 12:24:19.350543: Controller deactivated.
+2026-03-21 12:24:22.525996: Controller activated.
+2026-03-21 12:24:22.833369: Typed: SUPABASE Studio
+2026-03-21 12:24:23.015575: Controller deactivated.
+2026-03-21 12:24:23.717663: Controller activated.
+2026-03-21 12:24:23.909899: Pressed enter
+2026-03-21 12:24:24.110504: Controller deactivated.
+2026-03-21 12:24:42.887992: Controller activated.
+2026-03-21 12:24:43.099885: Opened Start Menu
+2026-03-21 12:24:43.305335: Controller deactivated.
+2026-03-21 12:24:43.987408: Controller activated.
+2026-03-21 12:24:44.310863: Typed: Netlify
+2026-03-21 12:24:44.508052: Controller deactivated.
+2026-03-21 12:24:45.415211: Controller activated.
+2026-03-21 12:24:45.610417: Pressed enter
+2026-03-21 12:24:45.809808: Controller deactivated.
+2026-03-21 12:24:55.440837: Controller activated.
+2026-03-21 12:24:55.666620: Opened Start Menu
+2026-03-21 12:24:55.867360: Controller deactivated.
+2026-03-21 12:24:56.590761: Controller activated.
+2026-03-21 12:24:56.915170: Typed: ChatGPT
+2026-03-21 12:24:57.109110: Controller deactivated.
+2026-03-21 12:24:57.730021: Controller activated.
+2026-03-21 12:24:57.911821: Pressed enter
+2026-03-21 12:24:58.110044: Controller deactivated.
+2026-03-21 12:25:08.283916: Controller activated.
+2026-03-21 12:25:08.474174: Opened Start Menu
+2026-03-21 12:25:08.665607: Controller deactivated.
+2026-03-21 12:25:10.229677: Controller activated.
+2026-03-21 12:25:10.564437: Typed: Keywordcraft
+2026-03-21 12:25:10.773924: Controller deactivated.
+2026-03-21 12:25:11.395327: Controller activated.
+2026-03-21 12:25:11.609958: Pressed enter
+2026-03-21 12:25:11.815436: Controller deactivated.
+2026-03-21 12:25:17.015080: Controller activated.
+2026-03-21 12:25:17.206914: Opened Start Menu
+2026-03-21 12:25:17.409137: Controller deactivated.
+2026-03-21 12:25:18.170224: Controller activated.
+2026-03-21 12:25:28.095189: Controller activated.
+2026-03-21 12:25:28.302760: Opened Start Menu
+2026-03-21 12:25:28.498421: Controller deactivated.
+2026-03-21 12:25:29.182161: Controller activated.
+2026-03-21 12:26:04.504951: Controller activated.
+2026-03-21 12:26:04.708560: Opened Start Menu
+2026-03-21 12:26:04.912555: Controller deactivated.
+2026-03-21 12:26:07.915464: Controller activated.
+2026-03-21 12:26:08.240023: Typed: QR Code
+2026-03-21 12:26:08.458244: Controller deactivated.
+2026-03-21 12:26:09.169890: Controller activated.
+2026-03-21 12:26:09.372143: Pressed enter
+2026-03-21 12:26:09.567199: Controller deactivated.
+2026-03-21 12:26:55.587362: Controller activated.
+2026-03-21 12:26:55.806839: Opened Start Menu
+2026-03-21 12:26:56.007126: Controller deactivated.
+2026-03-21 12:26:56.649572: Controller activated.
+2026-03-21 12:26:56.966928: Typed: QRcraft
+2026-03-21 12:26:57.168201: Controller deactivated.
+2026-03-21 12:26:57.886809: Controller activated.
+2026-03-21 12:26:58.068661: Pressed enter
+2026-03-21 12:26:58.264613: Controller deactivated.
+2026-03-21 12:27:23.054961: Controller activated.
+2026-03-21 12:27:39.414761: Controller activated.
+2026-03-21 12:27:39.722079: Hotkey alt+f4 pressed
+2026-03-21 12:27:39.910664: Controller deactivated.
+2026-03-21 12:27:41.216308: Controller activated.
+2026-03-21 12:27:41.516490: Hotkey alt+f4 pressed
+2026-03-21 12:27:41.714867: Controller deactivated.
+2026-03-22 10:09:06.311988: Controller activated.
+2026-03-22 10:09:06.653517: Typed: নমস্কার বন্ধুরা! 👋 আপনাদের জানাতে পেরে আমি অত্যন্ত আনন্দিত যে, আমি আমার নিজস্ব YouTube চ্যানেল [আপনার YouTube চ্যানেলের নাম]-এর যাত্রা শুরু করেছি! 🎉 এই চ্যানেলে আপনারা নিয়মিতভাবে ওয়েবসাইট তৈরি (Website Creation) এবং এআই লার্নিং (AI Learning) সম্পর্কিত আকর্ষণীয় এবং তথ্যবহুল কনটেন্ট দেখতে পাবেন। 💡 আপনাদের দক্ষতা বৃদ্ধি এবং নতুন কিছু শেখাই আমার লক্ষ্য। 🎯 আপনাদের সমর্থন আমার জন্য অত্যন্ত মূল্যবান। তাই, আমার পরিশ্রম এবং সৃষ্টিকে এগিয়ে নিয়ে যেতে চ্যানেলটি সাবস্ক্রাইব করার জন্য বিনীত অনুরোধ জানাচ্ছি। ভিডিওগুলো ভালো লাগলে অবশ্যই লাইক, কমেন্ট এবং বন্ধুদের সাথে শেয়ার করবেন। 👍💬🌐 চ্যানেল লিংক: [আপনার YouTube চ্যানেলের লিংক এখানে দিন] ধন্যবাদান্তে, [আপনার নাম বা চ্যানেলের নাম]
+2026-03-22 10:09:06.852626: Controller deactivated.
+2026-03-22 10:10:22.848452: Controller activated.
+2026-03-22 10:10:23.141401: Typed: আপনারা কি এআই লার্নিং (AI Learning) শিখতে আগ্রহী? 💡 তাহলে আমাদের ইউটিউব চ্যানেলটি সাবস্ক্রাইব করে রাখতে পারেন! এখানে ওয়েবসাইট ক্রিয়েটিং (Website Creating), অ্যাপ ক্রিয়েটিং (App Creating) সহ আরও অনেক আকর্ষণীয় ভিডিও আসছে। 🚀 সম্পূর্ণ দেখে সহজেই এআই লার্নিং শিখুন! চ্যানেল লিংক: [আপনার YouTube চ্যানেলের লিংক]
+2026-03-22 10:10:23.351753: Controller deactivated.
+2026-03-22 10:14:22.080142: Controller activated.
+2026-03-22 10:14:22.410504: Typed: AI Learning & Website Creation! 💡
+
+Are you excited to dive into the world of AI Learning? Then you should definitely subscribe to our YouTube channel! 🚀
+
+We have exciting videos coming up on Website Creating, App Creating, and much more. 🎓 Learn AI easily by watching everything! 💻
+
+Channel Link: [Your YouTube Channel Link]
+2026-03-22 10:14:22.602419: Controller deactivated.
+2026-03-22 10:15:50.169927: Controller activated.
+2026-03-22 10:15:50.500924: Typed: নতুন কিছু শিখতে প্রস্তুত? 💡 আমাদের YouTube চ্যানেল সাবস্ক্রাইব করুন! (Subscribe our YouTube channel!) 🚀 ওয়েবসাইট ক্রিয়েশন, এআই লার্নিং এবং আরও অনেক বিষয়ের উপর শীঘ্রই শর্ট ভিডিও আসছে। 🎓 গুরুত্বপূর্ণ আপডেট এবং পার্ট-টু-পার্ট ভিডিওর জন্য আমাদের Facebook পেজটিও ফলো করুন। 👍 সাথেই থাকুন! [YouTube Link] | [Facebook Page Link]
+2026-03-22 10:15:50.710543: Controller deactivated.
+2026-03-22 10:17:04.725602: Controller activated.
+2026-03-22 10:17:05.049881: Typed: Ready to learn something new? 💡 Subscribe to our YouTube channel! 🚀 Short videos on website creation, AI learning, and many more topics are coming soon. 🎓 Follow our Facebook page too for important updates and part-by-part videos! 👍 Stay connected! [YouTube Link] | [Facebook Page Link]
+2026-03-22 10:17:05.250924: Controller deactivated.
+2026-03-23 08:57:56.177017: Controller activated.
+2026-03-23 08:57:56.494904: Hotkey control+v pressed
+2026-03-23 08:57:56.696367: Controller deactivated.
+2026-03-23 08:57:58.909970: Controller activated.
+2026-03-23 08:57:59.111176: Pressed enter
+2026-03-23 08:57:59.317986: Controller deactivated.
+2026-03-23 09:15:04.897931: Controller activated.
+2026-03-23 09:15:05.327737: Typed: Family
+2026-03-23 09:15:05.519239: Controller deactivated.
+2026-03-23 09:15:37.011944: Controller activated.
+2026-03-23 09:15:37.405586: Typed: Relaxing
+2026-03-23 09:15:37.614199: Controller deactivated.
+2026-03-23 09:16:54.073101: Controller activated.
+2026-03-23 09:16:55.008756: Swipe right
+2026-03-23 09:16:55.212230: Controller deactivated.
+2026-03-25 20:03:21.321311: Controller activated.
+2026-03-25 20:03:21.686670: Typed: হলুদ
+2026-03-25 20:03:21.888173: Controller deactivated.
+2026-03-25 20:03:38.810954: Controller activated.
+2026-03-25 20:03:39.147613: Typed: Error running 'applo store': cannot import name 'with_temporary_activation' from 'keyboard_mouse_CTRL'
+2026-03-25 20:03:39.392909: Controller deactivated.
+2026-03-25 20:03:56.344719: Controller activated.
+2026-03-25 20:03:56.672804: Typed: Error running 'applo store': cannot import name 'with_temporary_activation' from 'keyboard_mouse_CTRL' (C:\Users\stum1322900\Downloads\Jarvis.v3.0-main-main - test\keyboard_mouse_CTRL.py)
+2026-03-25 20:03:56.881179: Controller deactivated.
+2026-03-25 20:49:30.374791: Controller activated.
+2026-03-25 20:49:30.683687: Typed: applopro.vercel.app
+2026-03-25 20:49:30.882936: Controller deactivated.
+2026-03-25 20:51:11.062433: Controller activated.
+2026-03-25 20:51:11.371360: Typed: applopro.vercel.app
+2026-03-25 20:51:11.568479: Controller deactivated.
+2026-03-25 21:24:40.570539: Controller activated.
+2026-03-25 21:24:40.918247: Typed: Restaurant Staff Hiring UAE
+Chefs Jobs Dubai
+Hiring in Abu Dhabi restaurants
+UAE Restaurant Labour
+F&B Jobs UAE
+2026-03-25 21:24:41.128296: Controller deactivated.
+2026-03-25 21:25:03.048027: Controller activated.
+2026-03-25 21:25:03.370523: Typed: Restaurant Staff Hiring UAE
+Chefs Jobs Dubai
+Hiring in Abu Dhabi restaurants
+UAE Restaurant Labour
+F&B Jobs UAE
+2026-03-25 21:25:03.568587: Controller deactivated.
+2026-03-25 21:25:15.054376: Controller activated.
+2026-03-25 21:25:15.357996: Typed: Hospitality Jobs UAE
+Line Cook Jobs Dubai
+Executive Chef Vacancies UAE
+Restaurant Management Opportunities UAE
+Job Seekers in Dubai - F&B
+2026-03-25 21:25:15.541098: Controller deactivated.
+2026-03-26 06:50:47.042360: Controller activated.
+2026-03-26 06:50:47.361355: Hotkey ctrl+t pressed
+2026-03-26 06:50:47.561274: Controller deactivated.
+2026-03-26 06:50:48.016041: Controller activated.
+2026-03-26 06:50:48.351499: Typed: download FFmpeg for Windows 11
+2026-03-26 06:50:48.555415: Controller deactivated.
+2026-03-26 06:50:48.976438: Controller activated.
+2026-03-26 06:50:49.171445: Pressed enter
+2026-03-26 06:50:49.358829: Controller deactivated.
+2026-03-26 06:52:58.503035: Controller activated.
+2026-03-26 06:52:58.822212: Hotkey ctrl+t pressed
+2026-03-26 06:52:59.038868: Controller deactivated.
+2026-03-26 06:52:59.560287: Controller activated.
+2026-03-26 06:52:59.896637: Typed: portable FFmpeg for Windows download
+2026-03-26 06:53:00.100698: Controller deactivated.
+2026-03-26 06:53:00.686443: Controller activated.
+2026-03-26 06:53:00.886422: Pressed enter
+2026-03-26 06:53:01.092980: Controller deactivated.
+2026-03-26 07:01:03.060678: Controller activated.
+2026-03-26 07:01:03.405469: Typed: আমি Windows-এর অ্যাডমিন নই, আমি অ্যাপ ইনস্টল করতে পারব না।
+2026-03-26 07:01:03.619086: Controller deactivated.
+2026-03-27 00:18:46.828291: Controller activated.
+2026-03-27 00:18:47.276499: Typed: ব্যবহারকারী তার স্ক্রিনে ভিডিও ফিড দেখতে পাচ্ছেন না।
+2026-03-27 00:18:47.496751: Controller deactivated.
+2026-03-27 01:31:15.235233: Controller activated.
+2026-03-27 01:31:15.574095: Typed: কন্টিনিউ
+2026-03-27 01:31:15.783749: Controller deactivated.

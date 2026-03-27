@@ -1,0 +1,78 @@
+{
+    "applo store kholo": [
+        "open_start_menu_tool(); type_text_tool(text=\"chrome\"); press_key_tool(key=\"enter\"); type_text_tool(text=\"applopro.vercel.app.\"); press_key_tool(key=\"enter\")"
+    ],
+    "এপ্সলু প্রো স্টোর খোলা": [
+        "Open Start Menu",
+        "Open Chrome",
+        "Open new tab",
+        "Type text from clipboard",
+        "Press Enter"
+    ],
+    "open apple store": [
+        "google_search(query='Apple Store')"
+    ],
+    "অ্যাপ স্টোর খোলো": [
+        "open_start_menu",
+        "open_chrome",
+        "open_new_tab"
+    ],
+    "অ্যাপলো স্টোর": [
+        "open_chrome",
+        "open_url:https://applopro.vercel.app/"
+    ],
+    "applo store": [
+        "open_chrome",
+        "open_new_tab",
+        "type:from_clipboard",
+        "press_enter"
+    ],
+    "এপ্লো স্টোর": [
+        "open_chrome",
+        "open_new_tab",
+        "type:applopro.vercel.app",
+        "press_enter"
+    ],
+    "এপ্লো অ্যাডমিন": [
+        "open_chrome",
+        "open_new_tab",
+        "type:apploadmin.vercel.app",
+        "press_enter"
+    ],
+    "জেজেড প্রম": [
+        "open_chrome",
+        "open_new_tab",
+        "type:jzstudiofrom.netlify.app",
+        "press_enter"
+    ],
+    "অ্যাপলো আপডেট": [
+        "open_app:chrome",
+        "open_url:https://apploprourcel.app"
+    ],
+    "এপ্লো প্রো": [
+        "open_app:chrome",
+        "open_new_tab",
+        "type:applopro.vercel.app",
+        "press_enter"
+    ],
+    "ইন ট্যাব টাইপ": [
+        "open_new_tab",
+        "type:applopro.vercel.app",
+        "press_key_tool:enter"
+    ],
+    "এপ্লো প্রো ইন ট্যাব": [
+        "open_new_tab",
+        "type:applopro.vercel.app",
+        "press_enter"
+    ],
+    "জেজেড প্রম ইন ট্যাব": [
+        "open_new_tab",
+        "type:jzstudiofrom.netlify.app",
+        "press_enter"
+    ],
+    "এপ্লো অ্যাডমিন ইন ট্যাব": [
+        "open_new_tab",
+        "type:apploadmin.vercel.app",
+        "press_enter"
+    ]
+}

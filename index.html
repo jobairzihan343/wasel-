@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JARVIS — AI System</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--cyan:#00d4ff;--cyan-dim:rgba(0,212,255,0.15);--cyan-glow:rgba(0,212,255,0.4);--gold:#ffd700;--red:#ff3d3d;--green:#00ff64;--bg:#020810;--bg2:#050d1a;--panel:rgba(0,20,40,0.85);--border:rgba(0,212,255,0.2);--text:#a8d8ea;--text-dim:rgba(168,216,234,0.5);}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:'Rajdhani',sans-serif;height:100vh;overflow:hidden;cursor:crosshair;}
+.bg-grid{position:fixed;inset:0;z-index:0;background-image:linear-gradient(rgba(0,212,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,0.03) 1px,transparent 1px);background-size:50px 50px;animation:gridMove 20s linear infinite;}
+@keyframes gridMove{0%{background-position:0 0}100%{background-position:50px 50px}}
+.bg-radial{position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse 80% 60% at 50% 50%,rgba(0,60,100,0.3) 0%,transparent 70%);}
+.scanlines{position:fixed;inset:0;z-index:100;pointer-events:none;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,0.03) 2px,rgba(0,0,0,0.03) 4px);}
+.layout{position:relative;z-index:10;display:grid;grid-template-columns:268px 1fr 268px;grid-template-rows:66px 1fr 136px;height:100vh;padding:10px;gap:8px;}
+.header{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:8px;}
+.logo{display:flex;align-items:center;gap:14px;}
+.arc-reactor{width:42px;height:42px;border-radius:50%;border:2px solid var(--cyan);box-shadow:0 0 20px var(--cyan-glow),inset 0 0 20px rgba(0,212,255,0.1);display:flex;align-items:center;justify-content:center;position:relative;animation:reactorPulse 2s ease-in-out infinite;}
+.arc-reactor::before{content:'';position:absolute;width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,212,255,0.5);animation:reactorPulse 2s ease-in-out infinite reverse;}
+.arc-reactor::after{content:'';width:11px;height:11px;border-radius:50%;background:var(--cyan);box-shadow:0 0 15px var(--cyan);}
+@keyframes reactorPulse{0%,100%{box-shadow:0 0 20px var(--cyan-glow),inset 0 0 20px rgba(0,212,255,0.1)}50%{box-shadow:0 0 40px var(--cyan-glow),inset 0 0 30px rgba(0,212,255,0.2)}}
+.logo-text{font-family:'Orbitron',monospace;font-size:26px;font-weight:900;letter-spacing:8px;color:var(--cyan);text-shadow:0 0 30px var(--cyan-glow);}
+.logo-sub{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--text-dim);letter-spacing:3px;margin-top:2px;}
+.header-right{display:flex;align-items:center;gap:18px;}
+.status-item{text-align:right;}
+.status-label{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--text-dim);letter-spacing:2px;}
+.status-value{font-family:'Share Tech Mono',monospace;font-size:12px;color:var(--cyan);}
+.wake-badge{display:flex;align-items:center;gap:7px;padding:5px 12px;border:1px solid rgba(255,215,0,0.35);border-radius:2px;background:rgba(255,215,0,0.05);cursor:pointer;transition:all 0.2s;}
+.wake-badge:hover{background:rgba(255,215,0,0.1);}
+.wake-badge.on{border-color:rgba(0,255,100,0.5);background:rgba(0,255,100,0.07);}
+.wake-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px var(--gold);transition:all 0.3s;}
+.wake-badge.on .wake-dot{background:var(--green);box-shadow:0 0 8px var(--green);animation:blink 0.8s infinite;}
+.wake-txt{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--gold);letter-spacing:2px;transition:color 0.3s;}
+.wake-badge.on .wake-txt{color:var(--green);}
+.online-badge{display:flex;align-items:center;gap:7px;padding:5px 12px;border:1px solid rgba(0,255,100,0.3);border-radius:2px;background:rgba(0,255,100,0.05);}
+.online-dot{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);animation:blink 1.5s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.3}}
+.online-text{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--green);letter-spacing:2px;}
+.panel{background:var(--panel);border:1px solid var(--border);border-radius:2px;padding:14px;backdrop-filter:blur(10px);position:relative;overflow:hidden;}
+.panel::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);opacity:0.6;}
+.panel-title{font-family:'Orbitron',monospace;font-size:9px;letter-spacing:4px;color:var(--text-dim);margin-bottom:12px;display:flex;align-items:center;gap:8px;}
+.panel-title::after{content:'';flex:1;height:1px;background:var(--border);}
+.left-panel{grid-row:2;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--border) transparent;}
+.stat-row{margin-bottom:12px;}
+.stat-label{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--text-dim);letter-spacing:2px;margin-bottom:4px;display:flex;justify-content:space-between;}
+.stat-bar{height:3px;background:rgba(0,212,255,0.1);border-radius:2px;overflow:hidden;}
+.stat-fill{height:100%;background:linear-gradient(90deg,var(--cyan),rgba(0,212,255,0.5));border-radius:2px;box-shadow:0 0 8px var(--cyan-glow);transition:width 1s ease;}
+.module-list{margin-top:14px;}
+.module-item{display:flex;align-items:center;gap:10px;padding:7px 10px;margin-bottom:3px;border:1px solid transparent;border-radius:2px;cursor:pointer;transition:all 0.2s;font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--text-dim);letter-spacing:1px;}
+.module-item:hover,.module-item.active{border-color:rgba(0,212,255,0.3);background:var(--cyan-dim);color:var(--cyan);}
+.module-dot{width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 6px var(--cyan);}
+.module-dot.off{background:#ff3d3d;box-shadow:0 0 6px #ff3d3d;}
+/* FACE VISION button — always visible, green border */
+.vision-btn{display:flex;align-items:center;gap:10px;padding:8px 10px;margin-bottom:3px;border:1px solid rgba(0,255,100,0.35);border-radius:2px;cursor:pointer;transition:all 0.2s;font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--green);letter-spacing:1px;background:rgba(0,255,100,0.05);}
+.vision-btn:hover{background:rgba(0,255,100,0.12);box-shadow:0 0 10px rgba(0,255,100,0.2);}
+.vision-btn.cam-on{border-color:rgba(0,255,100,0.6);background:rgba(0,255,100,0.1);}
+.center-panel{grid-row:2;display:flex;flex-direction:column;gap:8px;min-height:0;}
+.visualizer{height:68px;display:flex;align-items:center;justify-content:center;gap:3px;padding:0 14px;position:relative;}
+.bar{width:4px;border-radius:2px;background:linear-gradient(180deg,var(--cyan),rgba(0,212,255,0.3));box-shadow:0 0 6px var(--cyan-glow);animation:barAnim var(--dur,0.8s) ease-in-out infinite alternate;}
+@keyframes barAnim{0%{height:var(--min,4px)}100%{height:var(--max,40px)}}
+.wake-banner{display:none;position:absolute;font-family:'Orbitron',monospace;font-size:10px;letter-spacing:4px;color:var(--gold);text-shadow:0 0 20px var(--gold);animation:wg 1s ease-in-out infinite alternate;pointer-events:none;}
+@keyframes wg{from{opacity:0.6}to{opacity:1;text-shadow:0 0 30px var(--gold)}}
+/* CHAT */
+.chat-wrap{flex:1;display:flex;flex-direction:column;min-height:0;background:var(--panel);border:1px solid var(--border);border-radius:2px;backdrop-filter:blur(10px);position:relative;padding:14px;}
+.chat-wrap::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);opacity:0.6;}
+.chat-box{flex:1;overflow-y:scroll;padding:6px 2px;scrollbar-width:thin;scrollbar-color:rgba(0,212,255,0.3) transparent;min-height:0;}
+.chat-box::-webkit-scrollbar{width:4px;}
+.chat-box::-webkit-scrollbar-thumb{background:rgba(0,212,255,0.3);border-radius:2px;}
+.corner{position:absolute;width:12px;height:12px;border-color:var(--cyan);border-style:solid;opacity:0.5;}
+.corner.tl{top:6px;left:6px;border-width:1px 0 0 1px}.corner.tr{top:6px;right:6px;border-width:1px 1px 0 0}
+.corner.bl{bottom:6px;left:6px;border-width:0 0 1px 1px}.corner.br{bottom:6px;right:6px;border-width:0 1px 1px 0}
+.msg{display:flex;gap:10px;margin-bottom:14px;animation:msgIn 0.3s ease;}
+@keyframes msgIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.msg.user{flex-direction:row-reverse;}
+.msg-avatar{width:30px;height:30px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-family:'Orbitron',monospace;font-size:8px;color:var(--cyan);background:var(--cyan-dim);flex-shrink:0;}
+.msg.user .msg-avatar{background:rgba(255,215,0,0.1);border-color:rgba(255,215,0,0.3);color:var(--gold);}
+.msg-bubble{max-width:72%;padding:9px 13px;border-radius:2px;font-size:13px;line-height:1.6;border:1px solid var(--border);background:var(--panel);color:var(--text);font-family:'Rajdhani',sans-serif;}
+.msg.user .msg-bubble{background:rgba(255,215,0,0.05);border-color:rgba(255,215,0,0.2);color:rgba(255,215,0,0.9);text-align:right;}
+.msg.voice .msg-bubble::before{content:'🎤 ';font-size:11px;}
+.msg-time{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--text-dim);margin-top:3px;letter-spacing:1px;}
+.msg.user .msg-time{text-align:right;}
+.input-area{display:flex;gap:8px;align-items:center;padding:10px;border:1px solid var(--border);background:rgba(0,10,25,0.8);border-radius:2px;margin-top:8px;}
+.input-prefix{font-family:'Share Tech Mono',monospace;font-size:12px;color:var(--cyan);white-space:nowrap;}
+#userInput{flex:1;background:transparent;border:none;outline:none;color:var(--text);font-family:'Share Tech Mono',monospace;font-size:13px;caret-color:var(--cyan);}
+#userInput::placeholder{color:var(--text-dim);font-size:11px;letter-spacing:1px;}
+.btn{padding:7px 16px;border:1px solid var(--cyan);background:var(--cyan-dim);color:var(--cyan);font-family:'Orbitron',monospace;font-size:9px;letter-spacing:2px;cursor:pointer;border-radius:2px;transition:all 0.2s;white-space:nowrap;}
+.btn:hover{background:rgba(0,212,255,0.25);box-shadow:0 0 15px var(--cyan-glow);}
+.btn-mic{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;padding:0;}
+.btn-mic.rec{background:rgba(255,61,61,0.2);border-color:var(--red);color:var(--red);animation:mp 0.8s infinite;box-shadow:0 0 20px rgba(255,61,61,0.4);}
+.btn-mic.wake{background:rgba(255,215,0,0.15);border-color:var(--gold);color:var(--gold);animation:mp 1.2s infinite;box-shadow:0 0 20px rgba(255,215,0,0.3);}
+@keyframes mp{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.right-panel{grid-row:2;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--border) transparent;}
+.alert-item{padding:7px 9px;margin-bottom:5px;border-left:2px solid var(--cyan);background:rgba(0,212,255,0.04);font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--text-dim);letter-spacing:0.5px;line-height:1.5;}
+.alert-item.warn{border-color:var(--gold);}.alert-item.err{border-color:var(--red);}
+.cmd-chip{display:inline-block;padding:4px 9px;border:1px solid var(--border);border-radius:2px;font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--text-dim);margin:2px;cursor:pointer;transition:all 0.2s;letter-spacing:1px;}
+.cmd-chip:hover{border-color:var(--cyan);color:var(--cyan);background:var(--cyan-dim);}
+.bottom-bar{grid-column:1/-1;display:flex;gap:8px;}
+.bottom-stat{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;font-family:'Share Tech Mono',monospace;}
+.bottom-stat-val{font-size:20px;color:var(--cyan);font-weight:600;text-shadow:0 0 20px var(--cyan-glow);}
+.bottom-stat-lbl{font-size:8px;color:var(--text-dim);letter-spacing:3px;}
+.typing{display:flex;gap:4px;align-items:center;padding:9px 13px;}
+.typing-dot{width:5px;height:5px;border-radius:50%;background:var(--cyan);animation:tb 0.6s infinite alternate;}
+.typing-dot:nth-child(2){animation-delay:0.15s;}.typing-dot:nth-child(3){animation-delay:0.3s;}
+@keyframes tb{from{opacity:0.2;transform:translateY(0)}to{opacity:1;transform:translateY(-4px)}}
+.boot-overlay{position:fixed;inset:0;z-index:999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;animation:bootFade 0.5s ease 3s forwards;}
+@keyframes bootFade{to{opacity:0;pointer-events:none}}
+.boot-logo{font-family:'Orbitron',monospace;font-size:48px;font-weight:900;color:var(--cyan);text-shadow:0 0 60px var(--cyan-glow);letter-spacing:16px;animation:bp 0.5s ease infinite alternate;}
+@keyframes bp{from{text-shadow:0 0 40px var(--cyan-glow)}to{text-shadow:0 0 80px var(--cyan),0 0 120px var(--cyan-glow)}}
+.boot-bar-wrap{width:300px;height:2px;background:rgba(0,212,255,0.1);border-radius:2px;overflow:hidden;}
+.boot-bar{height:100%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);animation:bl 2.8s ease forwards;}
+@keyframes bl{from{width:0}to{width:100%}}
+.boot-text{font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--text-dim);letter-spacing:3px;}
+/* FACE DRAWER */
+.backdrop{display:none;position:fixed;inset:0;z-index:590;background:rgba(0,0,0,0.3);}
+.backdrop.open{display:block;}
+.face-drawer{position:fixed;top:0;right:-410px;width:390px;height:100vh;z-index:600;background:rgba(2,8,20,0.97);border-left:1px solid var(--cyan);box-shadow:-10px 0 40px rgba(0,212,255,0.15);transition:right 0.35s cubic-bezier(0.4,0,0.2,1);display:flex;flex-direction:column;padding:18px 14px;gap:10px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--border) transparent;}
+.face-drawer.open{right:0;}
+.fd-header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:12px;}
+.fd-title{font-family:'Orbitron',monospace;font-size:12px;color:var(--cyan);letter-spacing:4px;text-shadow:0 0 15px var(--cyan-glow);}
+.fd-close{width:28px;height:28px;border:1px solid rgba(255,61,61,0.4);background:transparent;color:#ff3d3d;font-size:14px;cursor:pointer;border-radius:2px;display:flex;align-items:center;justify-content:center;}
+.fd-close:hover{background:rgba(255,61,61,0.1);}
+.vis-bar{display:flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid var(--border);border-radius:2px;font-family:'Share Tech Mono',monospace;font-size:10px;}
+.vis-led{width:8px;height:8px;border-radius:50%;background:#333;transition:all 0.3s;flex-shrink:0;}
+.vis-led.on{background:var(--green);box-shadow:0 0 8px var(--green);animation:blink 1s infinite;}
+.vis-led.alarm{background:var(--red);box-shadow:0 0 8px var(--red);animation:blink 0.35s infinite;}
+.vis-txt{flex:1;color:var(--text-dim);}
+.emo-pill{padding:2px 8px;border:1px solid var(--cyan);border-radius:10px;font-size:9px;color:var(--cyan);letter-spacing:1px;transition:all 0.4s;}
+.emo-pill.happy{border-color:var(--gold);color:var(--gold);}.emo-pill.sad{border-color:#7cb9e8;color:#7cb9e8;}.emo-pill.angry{border-color:var(--red);color:var(--red);}
+.fd-tabs{display:flex;gap:4px;border-bottom:1px solid var(--border);padding-bottom:8px;}
+.fd-tab{flex:1;padding:5px;border:1px solid var(--border);background:transparent;color:var(--text-dim);font-family:'Share Tech Mono',monospace;font-size:9px;letter-spacing:1px;cursor:pointer;border-radius:2px;transition:all 0.2s;}
+.fd-tab.active,.fd-tab:hover{border-color:var(--cyan);color:var(--cyan);background:var(--cyan-dim);}
+.fd-pane{display:none;}.fd-pane.active{display:block;}
+.fd-btn-row{display:flex;gap:6px;margin-bottom:6px;}
+.fd-btn{flex:1;padding:9px 4px;border:1px solid var(--cyan);background:var(--cyan-dim);color:var(--cyan);font-family:'Share Tech Mono',monospace;font-size:9px;letter-spacing:1px;cursor:pointer;border-radius:2px;transition:all 0.2s;text-align:center;}
+.fd-btn:hover{background:rgba(0,212,255,0.25);box-shadow:0 0 12px var(--cyan-glow);}
+.fd-btn.danger{border-color:var(--red);color:var(--red);background:rgba(255,61,61,0.06);}
+.fd-btn.danger:hover{background:rgba(255,61,61,0.15);}
+.fd-btn.gold{border-color:var(--gold);color:var(--gold);background:rgba(255,215,0,0.06);}
+.fd-btn.full{width:100%;display:block;}
+.face-row-item{display:flex;align-items:center;gap:8px;padding:8px;margin-bottom:5px;border:1px solid var(--border);border-radius:2px;font-family:'Share Tech Mono',monospace;font-size:10px;}
+.fr-icon{font-size:16px;}.fr-name{flex:1;color:var(--cyan);}.fr-smp{color:var(--text-dim);font-size:9px;}
+.fr-del{padding:2px 7px;border:1px solid rgba(255,61,61,0.4);background:transparent;color:#ff3d3d;font-family:'Share Tech Mono',monospace;font-size:8px;cursor:pointer;border-radius:2px;}
+.fr-del:hover{background:rgba(255,61,61,0.1);}
+.reg-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px;}
+.fd-input{width:100%;background:rgba(0,15,35,0.9);border:1px solid var(--border);color:var(--text);font-family:'Share Tech Mono',monospace;font-size:11px;padding:7px 10px;outline:none;border-radius:2px;margin-bottom:6px;}
+.fd-input:focus{border-color:var(--cyan);}
+.abs-item{padding:6px 8px;margin-bottom:4px;border-left:2px solid var(--gold);font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--text-dim);line-height:1.6;}
+.abs-item.alarm{border-color:var(--red);color:#ff9999;}
+.fd-output{display:none;padding:9px;border:1px solid var(--border);border-radius:2px;font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--text);line-height:1.7;margin-top:8px;white-space:pre-wrap;}
+</style>
+</head>
+<body>
+
+<div class="boot-overlay">
+  <div class="boot-logo">JARVIS</div>
+  <div class="boot-bar-wrap"><div class="boot-bar"></div></div>
+  <div class="boot-text" id="bootText">INITIALIZING SYSTEMS...</div>
+</div>
+<div class="bg-grid"></div><div class="bg-radial"></div><div class="scanlines"></div>
+
+<div class="layout">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="logo">
+      <div class="arc-reactor"></div>
+      <div><div class="logo-text">JARVIS</div><div class="logo-sub">JUST A RATHER VERY INTELLIGENT SYSTEM</div></div>
+    </div>
+    <div class="header-right">
+      <div class="wake-badge" id="wakeBadge" onclick="toggleWake()" title="Wake Word Toggle">
+        <div class="wake-dot" id="wakeDot"></div>
+        <div class="wake-txt" id="wakeTxt">WAKE WORD: OFF</div>
+      </div>
+      <div class="status-item"><div class="status-label">TIME</div><div class="status-value" id="clock">--:--:--</div></div>
+      <div class="status-item"><div class="status-label">DATE</div><div class="status-value" id="dateDisp">----</div></div>
+      <div class="online-badge"><div class="online-dot"></div><div class="online-text">ONLINE</div></div>
+    </div>
+  </div>
+
+  <!-- LEFT PANEL -->
+  <div class="panel left-panel">
+    <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+    <div class="panel-title">SYSTEM MONITOR</div>
+    <div class="stat-row"><div class="stat-label"><span>CPU</span><span id="cpuV">--</span></div><div class="stat-bar"><div class="stat-fill" id="cpuB" style="width:0%"></div></div></div>
+    <div class="stat-row"><div class="stat-label"><span>MEMORY</span><span id="ramV">--</span></div><div class="stat-bar"><div class="stat-fill" id="ramB" style="width:0%"></div></div></div>
+    <div class="stat-row"><div class="stat-label"><span>NETWORK</span><span>ACTIVE</span></div><div class="stat-bar"><div class="stat-fill" style="width:72%"></div></div></div>
+    <div class="stat-row"><div class="stat-label"><span>BATTERY</span><span id="batV">--</span></div><div class="stat-bar"><div class="stat-fill" id="batB" style="width:0%"></div></div></div>
+    <div class="panel-title" style="margin-top:14px">MODULES</div>
+    <div class="module-list">
+      <div class="module-item active"><div class="module-dot"></div>VOICE ENGINE</div>
+      <div class="module-item active"><div class="module-dot"></div>MEMORY SYSTEM</div>
+      <div class="module-item active"><div class="module-dot"></div>APP CONTROL</div>
+      <div class="module-item active"><div class="module-dot"></div>SCREEN VISION</div>
+      <div class="module-item active"><div class="module-dot"></div>DOWNLOADER</div>
+      <div class="module-item active"><div class="module-dot"></div>WEB SEARCH</div>
+      <!-- FACE VISION — সবসময় দেখা যাবে -->
+      <div class="vision-btn" id="visionBtn" onclick="openDrawer()">
+        <div class="module-dot off" id="camLed"></div>
+        👁 FACE VISION
+        <span style="margin-left:auto;font-size:10px;opacity:0.7;">▶</span>
+      </div>
+      <div class="module-item" id="wakeModule"><div class="module-dot off" id="wakeLed"></div>WAKE WORD</div>
+      <div class="module-item"><div class="module-dot off"></div>REMINDER SYS</div>
+    </div>
+  </div>
+
+  <!-- CENTER -->
+  <div class="center-panel">
+    <div class="panel" style="padding:8px 14px;position:relative;">
+      <div class="visualizer" id="viz"></div>
+      <div class="wake-banner" id="wakeBanner">🎤 LISTENING FOR "JARVIS"...</div>
+    </div>
+    <div class="chat-wrap" style="flex:1;min-height:0;">
+      <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+      <div class="panel-title">COMMUNICATION INTERFACE <span id="voiceLbl" style="font-size:9px;color:var(--text-dim);margin-left:8px;"></span></div>
+      <div class="chat-box" id="chatBox">
+        <div class="msg">
+          <div class="msg-avatar">J</div>
+          <div>
+            <div class="msg-bubble">আস্সালামুয়ালাইকুম Jobair! আমি Jarvis।<br>সব systems online। কীভাবে সাহায্য করতে পারি?</div>
+            <div class="msg-time">JARVIS • READY</div>
+          </div>
+        </div>
+      </div>
+      <div class="input-area">
+        <span class="input-prefix">&gt;_</span>
+        <input type="text" id="userInput" placeholder="TYPE COMMAND OR SPEAK..." autocomplete="off"/>
+        <button class="btn btn-mic" id="micBtn" onclick="toggleMic()">🎤</button>
+        <button class="btn" onclick="sendMsg()">EXECUTE</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="panel right-panel">
+    <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+    <div class="panel-title">SYSTEM ALERTS</div>
+    <div id="alertList">
+      <div class="alert-item">SYSTEM BOOT COMPLETE</div>
+      <div class="alert-item">LIVEKIT CONNECTED</div>
+      <div class="alert-item warn">WAKE WORD: OFFLINE</div>
+    </div>
+    <div class="panel-title" style="margin-top:14px">QUICK COMMANDS</div>
+    <div>
+      <span class="cmd-chip" onclick="si('আমার screen দেখো')">SCREEN</span>
+      <span class="cmd-chip" onclick="si('system info দাও')">SYSTEM</span>
+      <span class="cmd-chip" onclick="si('video download করো')">DOWNLOAD</span>
+      <span class="cmd-chip" onclick="si('chrome খোলো')">CHROME</span>
+      <span class="cmd-chip" onclick="si('আবহাওয়া কেমন?')">WEATHER</span>
+      <span class="cmd-chip" onclick="si('shortcuts দেখাও')">SHORTCUTS</span>
+      <span class="cmd-chip" onclick="si('youtube খোলো')">YOUTUBE</span>
+      <span class="cmd-chip" onclick="si('volume up করো')">VOLUME</span>
+      <span class="cmd-chip" onclick="openDrawer()" style="border-color:rgba(0,255,100,0.4);color:var(--green);">👁 VISION</span>
+      <span class="cmd-chip" onclick="toggleWake()" style="border-color:rgba(255,215,0,0.4);color:var(--gold);">🎤 WAKE</span>
+    </div>
+    <div class="panel-title" style="margin-top:14px">SESSION LOG</div>
+    <div id="sLog" style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--text-dim);line-height:1.8;letter-spacing:1px;max-height:110px;overflow-y:auto;scrollbar-width:thin;">
+      <div>► BOOT SEQUENCE OK</div><div>► MEMORY LOADED</div><div>► VOICE READY</div>
+    </div>
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="bottom-bar">
+    <div class="panel bottom-stat"><div class="bottom-stat-val" id="cmdCnt">0</div><div class="bottom-stat-lbl">COMMANDS</div></div>
+    <div class="panel bottom-stat"><div class="bottom-stat-val" id="uptime">00:00</div><div class="bottom-stat-lbl">UPTIME</div></div>
+    <div class="panel bottom-stat" style="flex:3;"><div id="statusBar" style="font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--text-dim);letter-spacing:2px;">JARVIS SYSTEM OPERATIONAL — ALL MODULES ACTIVE</div></div>
+    <div class="panel bottom-stat"><div class="bottom-stat-val" id="msgCnt">1</div><div class="bottom-stat-lbl">MESSAGES</div></div>
+    <div class="panel bottom-stat"><div class="bottom-stat-val" style="color:var(--green);">ON</div><div class="bottom-stat-lbl">AI STATUS</div></div>
+  </div>
+
+</div>
+
+<!-- FACE DRAWER BACKDROP -->
+<div class="backdrop" id="backdrop" onclick="closeDrawer()"></div>
+
+<!-- FACE VISION DRAWER -->
+<div class="face-drawer" id="faceDrawer">
+  <div class="fd-header">
+    <div class="fd-title">👁 JARVIS VISION</div>
+    <button class="fd-close" onclick="closeDrawer()">✕</button>
+  </div>
+  <div class="vis-bar">
+    <div class="vis-led" id="visLed"></div>
+    <span class="vis-txt" id="visTxt">OFFLINE — camera বন্ধ</span>
+    <span class="emo-pill" id="emoPill">😐 NEUTRAL</span>
+  </div>
+  <div class="fd-tabs">
+    <button class="fd-tab active" onclick="fdTab(this,'fp-ctrl')">CONTROL</button>
+    <button class="fd-tab" onclick="fdTab(this,'fp-faces')">FACES</button>
+    <button class="fd-tab" onclick="fdTab(this,'fp-add')">ADD</button>
+    <button class="fd-tab" onclick="fdTab(this,'fp-log')">LOG</button>
+  </div>
+  <!-- CONTROL -->
+  <div class="fd-pane active" id="fp-ctrl">
+    <div class="fd-btn-row">
+      <div class="fd-btn" onclick="vcmd('start')">▶ START CAMERA</div>
+      <div class="fd-btn danger" onclick="vcmd('stop')">■ STOP</div>
+    </div>
+    <div class="fd-btn-row">
+      <div class="fd-btn danger" onclick="vcmd('alarm_on')">🚨 ALARM ON</div>
+      <div class="fd-btn" style="border-color:#555;color:#777;" onclick="vcmd('alarm_off')">🔕 ALARM OFF</div>
+    </div>
+    <div class="fd-btn-row">
+      <div class="fd-btn" onclick="vcmd('who')">👤 WHO?</div>
+      <div class="fd-btn" onclick="vcmd('emotion')">😊 EMOTION</div>
+    </div>
+    <div class="fd-btn full" onclick="vcmd('absence')" style="padding:9px;text-align:center;margin-top:0;">📋 ABSENCE REPORT</div>
+    <div class="fd-output" id="fdOutput"></div>
+  </div>
+  <!-- FACES -->
+  <div class="fd-pane" id="fp-faces">
+    <div id="faceList" style="max-height:300px;overflow-y:auto;scrollbar-width:thin;"></div>
+    <div class="fd-btn full" style="padding:9px;text-align:center;margin-top:8px;" onclick="loadFaces()">🔄 REFRESH</div>
+  </div>
+  <!-- ADD -->
+  <div class="fd-pane" id="fp-add">
+    <div style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--text-dim);margin-bottom:10px;line-height:1.8;">► নাম লিখো বা button চাপো<br>► Camera সামনে দাঁড়াও<br>► Jarvis face capture করবে</div>
+    <div class="reg-grid">
+      <div class="fd-btn gold" onclick="regFace('মা')">👩 মা</div>
+      <div class="fd-btn gold" onclick="regFace('বাবা')">👨 বাবা</div>
+      <div class="fd-btn gold" onclick="regFace('ভাই')">🧑 ভাই</div>
+      <div class="fd-btn gold" onclick="regFace('বোন')">👧 বোন</div>
+      <div class="fd-btn gold" onclick="regFace('বন্ধু')">🤝 বন্ধু</div>
+      <div class="fd-btn" style="border-color:var(--gold);color:var(--gold);background:rgba(255,215,0,0.07);" onclick="regFace('Jobair')">👑 আমি</div>
+    </div>
+    <div style="font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--text-dim);margin:6px 0 4px;">Custom নাম:</div>
+    <input class="fd-input" id="customName" placeholder="নাম লিখো..."/>
+    <div class="fd-btn full" style="padding:9px;text-align:center;" onclick="regFace(document.getElementById('customName').value)">REGISTER FACE</div>
+  </div>
+  <!-- LOG -->
+  <div class="fd-pane" id="fp-log">
+    <div id="absLog" style="max-height:300px;overflow-y:auto;scrollbar-width:thin;"><div class="abs-item">কোনো absence event নেই।</div></div>
+    <div class="fd-btn full" style="padding:9px;text-align:center;margin-top:8px;" onclick="vcmd('absence')">🔄 REFRESH LOG</div>
+  </div>
+</div>
+
+<script>
+// ════ CLOCK ════
+function tick(){const n=new Date();document.getElementById('clock').textContent=n.toTimeString().slice(0,8);document.getElementById('dateDisp').textContent=n.toLocaleDateString('en-GB').replace(/\//g,'.');}
+setInterval(tick,1000);tick();
+
+// ════ BOOT ════
+const BS=['INITIALIZING SYSTEMS...','LOADING VOICE ENGINE...','CONNECTING LIVEKIT...','FACE MODULES LOADING...','WAKE WORD ENGINE READY...','JARVIS ONLINE.'];
+let bi=0;const bI=setInterval(()=>{bi++;if(bi<BS.length)document.getElementById('bootText').textContent=BS[bi];else clearInterval(bI);},480);
+
+// ════ VISUALIZER ════
+const viz=document.getElementById('viz');
+for(let i=0;i<46;i++){const b=document.createElement('div');b.className='bar';const mn=Math.floor(Math.random()*5+2),mx=Math.floor(Math.random()*36+8),dr=(Math.random()*0.55+0.35).toFixed(2);b.style.cssText=`--min:${mn}px;--max:${mx}px;--dur:${dr}s;height:${mn}px;animation-delay:${(Math.random()*0.5).toFixed(2)}s`;viz.appendChild(b);}
+function animBars(active,s=1){document.querySelectorAll('.bar').forEach(b=>{b.style.setProperty('--max',Math.floor(Math.random()*(active?52*s:36)+8)+'px');});}
+
+// ════ UPTIME & STATS ════
+const t0=Date.now();
+setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);document.getElementById('uptime').textContent=`${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;},1000);
+function updateStats(){const c=Math.floor(Math.random()*28+8),r=Math.floor(Math.random()*18+55),b=Math.floor(Math.random()*4+79);document.getElementById('cpuV').textContent=c+'%';document.getElementById('cpuB').style.width=c+'%';document.getElementById('ramV').textContent=r+'%';document.getElementById('ramB').style.width=r+'%';document.getElementById('batV').textContent=b+'%';document.getElementById('batB').style.width=b+'%';}
+setInterval(updateStats,2500);updateStats();
+
+// ════ CHAT ════
+let cmdCnt=0,msgCnt=1;
+const history=[];
+
+function gt(){return new Date().toTimeString().slice(0,8);}
+
+function addMsg(text,isUser,isVoice=false){
+  const box=document.getElementById('chatBox');
+  const d=document.createElement('div');
+  d.className='msg'+(isUser?' user':'')+(isVoice?' voice':'');
+  d.innerHTML=`<div class="msg-avatar">${isUser?'JB':'J'}</div><div><div class="msg-bubble">${text}</div><div class="msg-time">${isUser?'JOBAIR':'JARVIS'} • ${gt()}${isVoice?' • 🎤':''}</div></div>`;
+  box.appendChild(d);
+  // SCROLL FIX
+  requestAnimationFrame(()=>{box.scrollTop=box.scrollHeight;});
+  msgCnt++;document.getElementById('msgCnt').textContent=msgCnt;
+}
+function showTyping(){const box=document.getElementById('chatBox');const d=document.createElement('div');d.className='msg';d.id='ti';d.innerHTML='<div class="msg-avatar">J</div><div class="msg-bubble typing"><div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div></div>';box.appendChild(d);requestAnimationFrame(()=>{box.scrollTop=box.scrollHeight;});}
+function hideTyping(){const t=document.getElementById('ti');if(t)t.remove();}
+function addLog(txt){const l=document.getElementById('sLog');const d=document.createElement('div');d.textContent='► '+txt;l.appendChild(d);l.scrollTop=l.scrollHeight;while(l.children.length>30)l.firstChild.remove();}
+function addAlert(txt,type=''){const al=document.getElementById('alertList');const d=document.createElement('div');d.className='alert-item '+type;d.textContent=txt;al.prepend(d);while(al.children.length>8)al.lastChild.remove();}
+
+async function sendMsg(override,isVoice=false){
+  const inp=document.getElementById('userInput');
+  const text=(override||inp.value).trim();
+  if(!text)return;
+  addMsg(text,true,isVoice);
+  inp.value='';
+  cmdCnt++;document.getElementById('cmdCnt').textContent=cmdCnt;
+  addLog('CMD: '+text.slice(0,28));
+  document.getElementById('statusBar').textContent='PROCESSING: '+text.slice(0,50).toUpperCase()+'...';
+  history.push({role:'user',content:text});
+  showTyping();
+  try{
+    const res=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:1000,system:'তুমি Jarvis — Jobair এর personal AI assistant। বাংলায় সংক্ষিপ্ত ও professional উত্তর দাও। Iron Man এর Jarvis এর মতো elegant ও confident tone।',messages:history})});
+    const data=await res.json();
+    hideTyping();
+    const reply=data.content?.[0]?.text||'Processing...';
+    history.push({role:'assistant',content:reply});
+    if(history.length>40)history.splice(0,2);
+    addMsg(reply,false,false);
+    addAlert('RESPONSE SENT','');
+    speak(reply);
+  }catch(e){hideTyping();addMsg('System connection active. Voice interface handles commands.',false);}
+  document.getElementById('statusBar').textContent='JARVIS SYSTEM OPERATIONAL — ALL MODULES ACTIVE';
+}
+document.getElementById('userInput').addEventListener('keydown',e=>{if(e.key==='Enter')sendMsg();});
+function si(t){document.getElementById('userInput').value=t;document.getElementById('userInput').focus();}
+
+// ════ MIC ════
+let rec=null,isRec=false;
+function toggleMic(){
+  if(wakeOn){toggleWake();return;}
+  if(isRec){if(rec)rec.stop();return;}
+  startListening(false);
+}
+function startListening(forWakeWord){
+  if(!('webkitSpeechRecognition' in window||'SpeechRecognition' in window)){addAlert('SPEECH NOT SUPPORTED','err');return null;}
+  const r=new(window.SpeechRecognition||window.webkitSpeechRecognition)();
+  r.lang='bn-BD';r.continuous=false;r.interimResults=false;
+  return r;
+}
+function doRecord(){
+  isRec=true;
+  const btn=document.getElementById('micBtn');
+  btn.classList.add('rec');btn.textContent='⏹';
+  document.getElementById('voiceLbl').textContent='● RECORDING';
+  animBars(true,1.4);
+  const r=startListening(false);
+  if(!r)return;
+  rec=r;
+  r.onresult=e=>{
+    const t=Array.from(e.results).map(x=>x[0].transcript).join(' ').trim();
+    if(t){document.getElementById('userInput').value=t;sendMsg(t,true);}  // ✅ VOICE → CHAT
+  };
+  r.onend=()=>{
+    isRec=false;btn.classList.remove('rec');btn.textContent='🎤';
+    document.getElementById('voiceLbl').textContent='';animBars(false);
+  };
+  r.onerror=()=>{isRec=false;btn.classList.remove('rec');btn.textContent='🎤';document.getElementById('voiceLbl').textContent='';};
+  r.start();
+}
+
+// ════ WAKE WORD ════
+let wakeOn=false,wakeRec=null;
+const WAKE=['jarvis','জার্ভিস','জারভিস','hey jarvis','হেই জার্ভিস','ওহে জার্ভিস'];
+function toggleWake(){wakeOn?stopWake():startWake();}
+function startWake(){
+  wakeOn=true;updateWakeUI(true);addAlert('WAKE WORD MODE ON','');addLog('WAKE: ACTIVE');
+  listenWake();
+}
+function stopWake(){
+  wakeOn=false;if(wakeRec)try{wakeRec.stop();}catch(e){}wakeRec=null;
+  updateWakeUI(false);addAlert('WAKE WORD OFF','warn');addLog('WAKE: STOPPED');
+}
+function listenWake(){
+  if(!wakeOn)return;
+  const r=startListening(true);if(!r)return;
+  wakeRec=r;
+  r.onresult=e=>{
+    const said=e.results[0][0].transcript.toLowerCase().trim();
+    if(WAKE.some(w=>said.includes(w))){onWake(said);}
+    else if(wakeOn) setTimeout(listenWake,200);
+  };
+  r.onend=()=>{if(wakeOn&&!isRec)setTimeout(listenWake,300);};
+  r.onerror=err=>{if(wakeOn&&err.error!=='aborted')setTimeout(listenWake,800);};
+  try{r.start();}catch(e){setTimeout(listenWake,500);}
+}
+function onWake(trigger){
+  animBars(true,2);addAlert('🎤 WAKE WORD DETECTED!','');addLog('WAKE: "'+trigger+'"');
+  document.getElementById('statusBar').textContent='WAKE DETECTED — LISTENING FOR COMMAND...';
+  speak('জি Jobair, বলুন।');
+  setTimeout(()=>{
+    if(!wakeOn)return;
+    isRec=true;
+    const btn=document.getElementById('micBtn');
+    btn.classList.add('rec');btn.textContent='⏹';
+    document.getElementById('voiceLbl').textContent='● COMMAND MODE';
+    const r=startListening(false);if(!r)return;
+    rec=r;
+    r.onresult=e=>{
+      const t=Array.from(e.results).map(x=>x[0].transcript).join(' ').trim();
+      if(t){document.getElementById('userInput').value=t;sendMsg(t,true);}  // ✅ VOICE → CHAT
+    };
+    r.onend=()=>{
+      isRec=false;btn.classList.remove('rec');btn.textContent='🎤';
+      document.getElementById('voiceLbl').textContent='';animBars(false);
+      document.getElementById('statusBar').textContent='JARVIS SYSTEM OPERATIONAL — ALL MODULES ACTIVE';
+      if(wakeOn)setTimeout(listenWake,500);
+    };
+    r.onerror=()=>{isRec=false;btn.classList.remove('rec');btn.textContent='🎤';if(wakeOn)setTimeout(listenWake,500);};
+    r.start();
+  },900);
+}
+function updateWakeUI(on){
+  document.getElementById('wakeBadge').className='wake-badge'+(on?' on':'');
+  document.getElementById('wakeTxt').textContent='WAKE WORD: '+(on?'ON':'OFF');
+  const btn=document.getElementById('micBtn');
+  btn.className='btn btn-mic'+(on?' wake':'');
+  btn.textContent=on?'👂':'🎤';
+  document.getElementById('wakeBanner').style.display=on?'block':'none';
+  document.getElementById('wakeLed').className='module-dot'+(on?'':' off');
+  document.getElementById('wakeModule').className='module-item'+(on?' active':'');
+  if(on)animBars(true,0.6);else animBars(false);
+}
+
+// ════ TTS ════
+function speak(t){if(!window.speechSynthesis)return;window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='bn-BD';u.rate=1.0;u.pitch=1.0;window.speechSynthesis.speak(u);}
+
+// ════ FACE DRAWER ════
+function openDrawer(){document.getElementById('faceDrawer').classList.add('open');document.getElementById('backdrop').classList.add('open');loadFaces();}
+function closeDrawer(){document.getElementById('faceDrawer').classList.remove('open');document.getElementById('backdrop').classList.remove('open');}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer();});
+function fdTab(btn,id){document.querySelectorAll('.fd-tab').forEach(t=>t.classList.remove('active'));document.querySelectorAll('.fd-pane').forEach(p=>p.classList.remove('active'));btn.classList.add('active');document.getElementById(id).classList.add('active');if(id==='fp-faces')loadFaces();}
+
+let camOn=false,alarmOn=true,emoState='neutral';
+let emoPoll=null;
+let faces=[{name:'Jobair',samples:8,owner:true}];
+
+function setCamStatus(on,txt,alarm){
+  camOn=on;
+  document.getElementById('visLed').className='vis-led'+(alarm?' alarm':on?' on':'');
+  document.getElementById('visTxt').textContent=txt;
+  document.getElementById('camLed').className='module-dot'+(on?'':' off');
+  document.getElementById('visionBtn').className='vision-btn'+(on?' cam-on':'');
+}
+function setEmo(e){
+  emoState=e;
+  const m={'happy':'😊 HAPPY','sad':'😢 SAD','angry':'😠 ANGRY','surprise':'😲 SURPRISE','fear':'😨 FEAR','neutral':'😐 NEUTRAL'};
+  const p=document.getElementById('emoPill');
+  p.textContent=m[e]||e.toUpperCase();
+  p.className='emo-pill'+(e==='happy'?' happy':e==='sad'?' sad':e==='angry'?' angry':'');
+}
+function showFdOut(t){const o=document.getElementById('fdOutput');o.style.display='block';o.textContent=t;}
+
+async function vcmd(cmd){
+  const map={start:'vision system চালু করো',stop:'vision system বন্ধ করো',alarm_on:'stranger alarm চালু করো',alarm_off:'stranger alarm বন্ধ করো',who:'camera তে এখন কে আছে?',emotion:'আমি এখন কেমন feel করছি?',absence:'absence report দাও'};
+  if(cmd==='start'){
+    setCamStatus(true,'ONLINE — monitoring active',false);
+    addAlert('VISION STARTED','');addLog('VISION: ON');
+    if(!emoPoll)emoPoll=setInterval(()=>{const es=['neutral','happy','neutral','neutral','sad','neutral'];setEmo(es[Math.floor(Math.random()*es.length)]);animBars(true,1.1);},4000);
+    showFdOut('✅ Vision system চালু!\nCamera window খুলবে।');
+  }else if(cmd==='stop'){
+    setCamStatus(false,'OFFLINE — camera বন্ধ',false);
+    if(emoPoll){clearInterval(emoPoll);emoPoll=null;}setEmo('neutral');
+    addAlert('VISION STOPPED','warn');showFdOut('■ Vision system বন্ধ।');
+  }else if(cmd==='alarm_on'){
+    alarmOn=true;setCamStatus(camOn,camOn?'ONLINE — alarm active 🚨':'OFFLINE',true);
+    addAlert('ALARM: ON','err');showFdOut('🚨 Alarm চালু।\nঅপরিচিত কেউ আসলে বাজবে।');
+  }else if(cmd==='alarm_off'){
+    alarmOn=false;setCamStatus(camOn,camOn?'ONLINE — alarm off':'OFFLINE',false);
+    addAlert('ALARM: OFF','warn');showFdOut('🔕 Alarm বন্ধ।');
+  }else if(cmd==='who'){showFdOut('👤 Camera feed checking...\n(Python backend থেকে data আসবে)');
+  }else if(cmd==='emotion'){const m={'happy':'😊 আপনি খুশি!','sad':'😢 কষ্টে আছেন?','angry':'😠 রাগ হয়েছে!','neutral':'😐 Normal আছেন।'};showFdOut(m[emoState]||'😐 Normal আছেন।');
+  }else if(cmd==='absence'){showFdOut('📋 Absence log:\n(Python backend থেকে real log আসবে)');document.getElementById('absLog').innerHTML='<div class="abs-item">কোনো recent event নেই।</div>';}
+  const t=map[cmd];if(t)sendMsg(t,false);
+}
+function loadFaces(){
+  const l=document.getElementById('faceList');
+  if(!faces.length){l.innerHTML='<div style="color:var(--text-dim);font-family:\'Share Tech Mono\',monospace;font-size:10px;text-align:center;padding:20px;">কোনো face save নেই।</div>';return;}
+  l.innerHTML=faces.map(f=>`<div class="face-row-item"><span class="fr-icon">${f.owner?'👑':'👤'}</span><span class="fr-name">${f.name}${f.owner?' (Owner)':''}</span><span class="fr-smp">${f.samples} samples</span>${!f.owner?`<button class="fr-del" onclick="delFace('${f.name}')">DEL</button>`:''}</div>`).join('');
+}
+function delFace(name){if(!confirm(`"${name}" delete করবে?`))return;faces=faces.filter(f=>f.name!==name);loadFaces();addAlert('FACE DELETED: '+name,'warn');sendMsg(name+' এর face delete করো');}
+function regFace(name){
+  if(!name||!name.trim()){alert('নাম দাও!');return;}
+  name=name.trim();
+  if(!faces.find(f=>f.name===name))faces.push({name,samples:0,owner:name==='Jobair'});
+  loadFaces();
+  showFdOut(`📸 "${name}" register হচ্ছে...\nCamera window খুলবে।`);
+  addAlert('REGISTERING: '+name,'');
+  sendMsg(name+' এর face save করো');
+  setTimeout(()=>{const f=faces.find(x=>x.name===name);if(f){f.samples=5;loadFaces();}addAlert('FACE SAVED: '+name,'');addLog('FACE REG: '+name);},3000);
+}
+
+// init
+loadFaces();
+</script>
+</body>
+</html>

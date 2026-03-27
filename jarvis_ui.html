@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JARVIS — Live Command Center</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Exo+2:wght@300;400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--c:#00e5ff;--gold:#ffc400;--red:#ff1744;--green:#00e676;--bg:#030a12;--panel:rgba(6,18,38,0.92);--border:rgba(0,229,255,0.13);--border2:rgba(0,229,255,0.28);--text:#afd4e8;--dim:rgba(175,212,232,0.42);--glow:rgba(0,229,255,0.32);--glow2:rgba(0,229,255,0.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;width:100%;overflow:hidden}
+body{background:var(--bg);color:var(--text);font-family:'Exo 2',sans-serif}
+
+.bg-grid{position:fixed;inset:0;z-index:0;background-image:linear-gradient(rgba(0,229,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,255,.035) 1px,transparent 1px);background-size:40px 40px;animation:gs 28s linear infinite}
+@keyframes gs{to{background-position:40px 40px}}
+.bg-glow{position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse 65% 55% at 18% 50%,rgba(0,70,130,.22) 0%,transparent 60%),radial-gradient(ellipse 45% 40% at 82% 50%,rgba(0,35,75,.18) 0%,transparent 60%)}
+.scan{position:fixed;inset:0;z-index:1000;pointer-events:none;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,0,0,.035) 3px,rgba(0,0,0,.035) 4px)}
+
+/* ── ROOT LAYOUT: header / body / footer ── */
+.app{position:relative;z-index:10;display:flex;flex-direction:column;height:100vh;padding:7px;gap:7px}
+
+/* Header */
+.hdr{flex-shrink:0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border2);padding-bottom:7px}
+.logo{display:flex;align-items:center;gap:13px}
+.reactor{width:40px;height:40px;border-radius:50%;border:2px solid var(--c);box-shadow:0 0 18px var(--glow);display:flex;align-items:center;justify-content:center;position:relative;animation:rp 2.5s ease-in-out infinite;cursor:pointer;flex-shrink:0}
+.reactor::before{content:'';position:absolute;width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,229,255,.38);animation:rp 2.5s ease-in-out infinite reverse}
+.rcore{width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+@keyframes rp{0%,100%{box-shadow:0 0 18px var(--glow)}50%{box-shadow:0 0 36px var(--glow)}}
+.lname{font-family:'Orbitron',monospace;font-size:23px;font-weight:900;letter-spacing:9px;color:var(--c);text-shadow:0 0 28px var(--glow)}
+.lsub{font-family:'Share Tech Mono',monospace;font-size:8px;color:var(--dim);letter-spacing:2px;margin-top:1px}
+.hdr-mid{display:flex;align-items:center;gap:14px}
+.spill{display:flex;align-items:center;gap:6px;padding:4px 12px;border:1px solid rgba(0,230,118,.28);background:rgba(0,230,118,.05);border-radius:20px}
+.pdot{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 6px var(--green);animation:pd 1.5s infinite}
+@keyframes pd{0%,100%{opacity:1}50%{opacity:.28}}
+.spill span{font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--green);letter-spacing:2px}
+.aist{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:2px;padding:4px 12px;border:1px solid var(--border2);border-radius:2px;transition:all .3s;color:var(--dim)}
+.aist.listening{border-color:var(--green);color:var(--green);background:rgba(0,230,118,.07);animation:sg .8s infinite alternate}
+.aist.speaking{border-color:var(--gold);color:var(--gold);background:rgba(255,196,0,.07);animation:sg .8s infinite alternate}
+.aist.processing{border-color:var(--c);color:var(--c);background:rgba(0,229,255,.07)}
+@keyframes sg{from{box-shadow:none}to{box-shadow:0 0 10px currentColor}}
+.hdr-r{display:flex;align-items:center;gap:16px}
+.hs{text-align:right}.hs-v{font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--c)}.hs-l{font-family:'Share Tech Mono',monospace;font-size:8px;color:var(--dim);letter-spacing:2px}
+
+/* ── MAIN BODY (3 columns) ── */
+.body{flex:1;display:grid;grid-template-columns:245px 1fr 280px;gap:7px;overflow:hidden;min-height:0}
+
+/* Panel base */
+.pnl{background:var(--panel);border:1px solid var(--border);border-radius:3px;backdrop-filter:blur(12px);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.pnl::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--c),transparent);opacity:.45}
+.pt{flex-shrink:0;font-family:'Orbitron',monospace;font-size:8px;letter-spacing:3px;color:var(--dim);padding:9px 12px 7px;display:flex;align-items:center;gap:7px;border-bottom:1px solid var(--border)}
+.pt::after{content:'';flex:1;height:1px;background:var(--border)}
+.cr{position:absolute;width:8px;height:8px;border-color:var(--c);border-style:solid;opacity:.38}
+.tl{top:5px;left:5px;border-width:1px 0 0 1px}.tr{top:5px;right:5px;border-width:1px 1px 0 0}.bl{bottom:5px;left:5px;border-width:0 0 1px 1px}.br{bottom:5px;right:5px;border-width:0 1px 1px 0}
+
+/* ── LEFT PANEL ── */
+.left{overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+.fb{flex-shrink:0;margin:7px 11px;border:1px solid var(--border);border-radius:2px;overflow:hidden;background:rgba(0,0,0,.55);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;position:relative}
+.fb img{width:100%;height:100%;object-fit:cover;display:none}
+.fph{display:flex;flex-direction:column;align-items:center;gap:5px;opacity:.3}
+.fph svg{width:30px;height:30px;fill:var(--c)}.fph span{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--c);letter-spacing:2px}
+.fo{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.88));padding:7px;display:none}
+.fn{font-family:'Orbitron',monospace;font-size:10px;color:var(--c);letter-spacing:2px}.fe{font-family:'Share Tech Mono',monospace;font-size:8px;color:var(--dim);margin-top:1px}
+.si{flex-shrink:0;padding:7px 12px;border-bottom:1px solid var(--border)}
+.sr{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.sn{font-family:'Share Tech Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--dim)}.sv{font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--c)}
+.bar{height:2px;background:rgba(0,229,255,.09);border-radius:2px;overflow:hidden}.bf{height:100%;border-radius:2px;background:linear-gradient(90deg,var(--c),rgba(0,229,255,.38));box-shadow:0 0 5px var(--glow);transition:width 1s ease}
+.bf.w{background:linear-gradient(90deg,var(--gold),rgba(255,196,0,.38))}.bf.d{background:linear-gradient(90deg,var(--red),rgba(255,23,68,.38))}
+.ml{flex-shrink:0}
+.mi{display:flex;align-items:center;gap:8px;padding:6px 12px;font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--dim);letter-spacing:1px;cursor:pointer;transition:all .2s;border-left:2px solid transparent}
+.mi:hover{background:var(--glow2);color:var(--c);border-color:var(--c)}.mi.on{color:var(--c);border-color:var(--c);background:var(--glow2)}
+.md{width:5px;height:5px;border-radius:50%;background:var(--green);box-shadow:0 0 5px var(--green);flex-shrink:0}
+.md.off{background:var(--dim);box-shadow:none}.md.w{background:var(--gold);box-shadow:0 0 5px var(--gold)}
+
+/* ── CENTER PANEL ── */
+.center{display:flex;flex-direction:column;overflow:hidden}
+
+.viz-wrap{flex-shrink:0;height:60px;display:flex;align-items:center;justify-content:center;gap:2px;padding:0 12px;border-bottom:1px solid var(--border)}
+.vb{width:3px;border-radius:2px;background:linear-gradient(to top,var(--c),rgba(0,229,255,.18));box-shadow:0 0 3px var(--glow);animation:va var(--d,.8s) ease-in-out infinite alternate;transform-origin:bottom}
+@keyframes va{from{height:var(--mn,2px)}to{height:var(--mx,26px)}}
+
+.cmd-line{flex-shrink:0;padding:6px 12px;display:flex;align-items:center;gap:6px;border-bottom:1px solid var(--border);background:rgba(0,229,255,.025)}
+.cpfx{font-family:'Share Tech Mono',monospace;font-size:12px;color:var(--c)}.ctxt{flex:1;font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--c);letter-spacing:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ccur{width:2px;height:12px;background:var(--c);animation:bl .8s infinite;flex-shrink:0}
+@keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}
+
+/* CHAT — this is the ONLY scrollable area in center */
+.chat-area{flex:1;overflow:hidden;display:flex;flex-direction:column;min-height:0}
+.chat-msgs{flex:1;overflow-y:auto;padding:8px 10px;display:flex;flex-direction:column;gap:8px;scrollbar-width:thin;scrollbar-color:var(--border) transparent;scroll-behavior:smooth}
+.chat-msgs::-webkit-scrollbar{width:4px}.chat-msgs::-webkit-scrollbar-track{background:transparent}.chat-msgs::-webkit-scrollbar-thumb{background:var(--border);border-radius:2px}
+
+.msg{display:flex;gap:8px;animation:mi2 .28s ease}
+@keyframes mi2{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.msg.user{flex-direction:row-reverse}
+.mav{width:28px;height:28px;border-radius:50%;flex-shrink:0;border:1px solid var(--border2);background:var(--glow2);display:flex;align-items:center;justify-content:center;font-family:'Orbitron',monospace;font-size:8px;color:var(--c)}
+.msg.user .mav{background:rgba(255,196,0,.09);border-color:rgba(255,196,0,.28);color:var(--gold)}
+.msg.tool .mav,.msg.tool_result .mav{font-size:12px}
+.mb{max-width:76%}.mbl{padding:8px 11px;border:1px solid var(--border);background:var(--panel);border-radius:2px;font-size:13px;line-height:1.6;color:var(--text);word-break:break-word}
+.msg.user .mbl{background:rgba(255,196,0,.04);border-color:rgba(255,196,0,.18);color:rgba(255,196,0,.9)}
+.msg.tool .mbl{background:rgba(0,229,255,.04);border-color:rgba(0,229,255,.18);font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--c)}
+.msg.tool.running .mbl{animation:tp 1s infinite alternate}
+@keyframes tp{from{border-color:rgba(0,229,255,.18)}to{border-color:var(--c);box-shadow:0 0 8px var(--glow2)}}
+.msg.tool_result .mbl{background:rgba(0,230,118,.04);border-color:rgba(0,230,118,.18);color:var(--green);font-family:'Share Tech Mono',monospace;font-size:10px}
+.mt{font-family:'Share Tech Mono',monospace;font-size:8px;color:var(--dim);margin-top:2px;padding:0 2px;letter-spacing:1px}
+.msg.user .mt{text-align:right}
+
+/* Input */
+.input-bar{flex-shrink:0;display:flex;gap:7px;align-items:center;padding:8px 10px;border-top:1px solid var(--border);background:rgba(0,229,255,.02)}
+.ipfx{font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--c);flex-shrink:0}
+#ui{flex:1;background:transparent;border:none;outline:none;color:var(--text);font-family:'Share Tech Mono',monospace;font-size:12px;caret-color:var(--c)}
+#ui::placeholder{color:var(--dim);font-size:10px}
+.btn{padding:6px 12px;border:1px solid var(--c);background:var(--glow2);color:var(--c);font-family:'Orbitron',monospace;font-size:8px;letter-spacing:2px;cursor:pointer;border-radius:2px;transition:all .2s;white-space:nowrap;flex-shrink:0}
+.btn:hover{background:rgba(0,229,255,.18);box-shadow:0 0 10px var(--glow)}
+.bm{width:33px;height:33px;padding:0;border-radius:50%;font-size:13px;display:flex;align-items:center;justify-content:center}
+.bm.on{border-color:var(--red);background:rgba(255,23,68,.14);color:var(--red);animation:mp .7s infinite;box-shadow:0 0 14px rgba(255,23,68,.38)}
+@keyframes mp{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+
+/* ── RIGHT PANEL ── */
+.right{overflow:hidden}
+.qg{flex-shrink:0;display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:6px 9px}
+.qc{padding:5px 6px;border:1px solid var(--border);background:rgba(0,229,255,.025);border-radius:2px;font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--dim);letter-spacing:1px;cursor:pointer;text-align:center;transition:all .2s}
+.qc:hover{border-color:var(--c);color:var(--c);background:var(--glow2)}
+.af{flex:1;overflow-y:auto;padding:2px 0;scrollbar-width:thin;scrollbar-color:var(--border) transparent;min-height:0}
+.ai2{padding:5px 9px;border-left:2px solid var(--c);background:rgba(0,229,255,.025);margin:2px 7px;font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--dim);line-height:1.5;animation:alin .25s ease}
+@keyframes alin{from{opacity:0;transform:translateX(7px)}to{opacity:1;transform:none}}
+.ai2.w{border-color:var(--gold)}.ai2.e{border-color:var(--red)}.ai2.ok{border-color:var(--green)}
+.at2{color:var(--dim);opacity:.55;margin-right:4px}
+.ss{flex-shrink:0;display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--border)}
+.sv2{padding:6px;text-align:center;border-right:1px solid var(--border)}
+.sv2:last-child{border-right:none}
+.sv2v{font-family:'Orbitron',monospace;font-size:14px;color:var(--c);text-shadow:0 0 8px var(--glow)}
+.sv2l{font-family:'Share Tech Mono',monospace;font-size:7px;color:var(--dim);letter-spacing:2px;margin-top:1px}
+
+/* ── FOOTER ── */
+.ftr{flex-shrink:0;display:flex;align-items:center;gap:7px;padding-top:5px;border-top:1px solid var(--border)}
+.fs{flex:1;display:flex;flex-direction:column;align-items:center}
+.fsv{font-family:'Orbitron',monospace;font-size:12px;color:var(--c)}
+.fsl{font-family:'Share Tech Mono',monospace;font-size:7px;color:var(--dim);letter-spacing:2px}
+.ftk{flex:5;overflow:hidden;height:24px;display:flex;align-items:center;border:1px solid var(--border);padding:0 7px}
+.tkt{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--dim);letter-spacing:2px;white-space:nowrap;animation:tk 30s linear infinite}
+@keyframes tk{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
+
+/* Boot */
+.boot{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;animation:bo .4s ease 2.8s forwards}
+@keyframes bo{to{opacity:0;pointer-events:none}}
+.bl2{font-family:'Orbitron',monospace;font-size:48px;font-weight:900;color:var(--c);letter-spacing:13px;text-shadow:0 0 55px var(--glow);animation:bg2 .5s ease infinite alternate}
+@keyframes bg2{from{text-shadow:0 0 38px var(--glow)}to{text-shadow:0 0 75px var(--c),0 0 115px var(--glow)}}
+.bp2{width:290px;height:2px;background:rgba(0,229,255,.09);border-radius:2px;overflow:hidden}.bb2{height:100%;background:var(--c);box-shadow:0 0 9px var(--c);animation:bld 2.5s ease forwards}
+@keyframes bld{from{width:0}to{width:100%}}
+.bm3{font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--dim);letter-spacing:3px}
+</style>
+</head>
+<body>
+<div class="boot"><div class="bl2">JARVIS</div><div class="bp2"><div class="bb2"></div></div><div class="bm3" id="bm">INITIALIZING...</div></div>
+<div class="bg-grid"></div><div class="bg-glow"></div><div class="scan"></div>
+
+<div class="app">
+
+<!-- Header -->
+<div class="hdr">
+  <div class="logo">
+    <div class="reactor" onclick="toggleMic()"><div class="rcore"></div></div>
+    <div><div class="lname">JARVIS</div><div class="lsub">LIVE COMMAND CENTER • BY JOBAIR</div></div>
+  </div>
+  <div class="hdr-mid">
+    <div class="spill"><div class="pdot"></div><span id="onst">ONLINE</span></div>
+    <div class="aist" id="ais">STANDBY</div>
+  </div>
+  <div class="hdr-r">
+    <div class="hs"><div class="hs-v" id="clk">--:--:--</div><div class="hs-l">TIME</div></div>
+    <div class="hs"><div class="hs-v" id="dt">--/--</div><div class="hs-l">DATE</div></div>
+    <div class="hs"><div class="hs-v" id="bat" style="color:var(--green)">---%</div><div class="hs-l">BATTERY</div></div>
+  </div>
+</div>
+
+<!-- Body -->
+<div class="body">
+
+  <!-- Left -->
+  <div class="pnl left">
+    <div class="cr tl"></div><div class="cr tr"></div><div class="cr bl"></div><div class="cr br"></div>
+    <div class="pt">SYSTEM</div>
+    <div class="fb">
+      <img id="fi" alt="">
+      <div class="fph" id="fph"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg><span>CAMERA OFF</span></div>
+      <div class="fo" id="fo"><div class="fn" id="fn"></div><div class="fe" id="fem"></div></div>
+    </div>
+    <div class="si"><div class="sr"><span class="sn">CPU</span><span class="sv" id="cv">--%</span></div><div class="bar"><div class="bf" id="cb" style="width:0"></div></div></div>
+    <div class="si"><div class="sr"><span class="sn">RAM</span><span class="sv" id="rv">--%</span></div><div class="bar"><div class="bf" id="rb" style="width:0"></div></div></div>
+    <div class="si"><div class="sr"><span class="sn">BATTERY</span><span class="sv" id="batl">--%</span></div><div class="bar"><div class="bf" id="batb" style="width:70%;background:linear-gradient(90deg,var(--green),rgba(0,230,118,.4))"></div></div></div>
+    <div class="pt">MODULES</div>
+    <div class="ml">
+      <div class="mi on"><div class="md"></div>VOICE ENGINE</div>
+      <div class="mi on"><div class="md"></div>MEMORY SYSTEM</div>
+      <div class="mi on"><div class="md"></div>APP CONTROL</div>
+      <div class="mi" id="mf" onclick="toggleCam()"><div class="md off" id="fd"></div>FACE VISION</div>
+      <div class="mi on"><div class="md"></div>DOWNLOADER</div>
+      <div class="mi on"><div class="md"></div>WEB SEARCH</div>
+      <div class="mi" id="ms"><div class="md w"></div>SCREEN SHARE</div>
+    </div>
+  </div>
+
+  <!-- Center -->
+  <div class="pnl center">
+    <div class="cr tl"></div><div class="cr tr"></div><div class="cr bl"></div><div class="cr br"></div>
+    <div class="pt" style="justify-content:space-between">
+      <span>COMMUNICATION INTERFACE</span>
+      <button class="btn" style="padding:2px 8px;font-size:7px;border-color:var(--red);color:var(--red)" onclick="clearChat()">CLEAR</button>
+    </div>
+
+    <!-- Visualizer -->
+    <div class="viz-wrap" id="vz"></div>
+
+    <!-- Command line -->
+    <div class="cmd-line">
+      <span class="cpfx">&gt;_</span>
+      <span class="ctxt" id="ct">JARVIS SYSTEM READY — AWAITING COMMAND</span>
+      <div class="ccur"></div>
+    </div>
+
+    <!-- Chat — ONLY this scrolls -->
+    <div class="chat-area">
+      <div class="chat-msgs" id="cw"></div>
+      <div class="input-bar">
+        <span class="ipfx">&gt;_</span>
+        <input type="text" id="ui" placeholder="TYPE COMMAND OR SPEAK...">
+        <button class="btn bm" id="mb" onclick="toggleMic()">🎤</button>
+        <button class="btn" onclick="send()">EXECUTE</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right -->
+  <div class="pnl right">
+    <div class="cr tl"></div><div class="cr tr"></div><div class="cr bl"></div><div class="cr br"></div>
+    <div class="pt">QUICK COMMANDS</div>
+    <div class="qg">
+      <div class="qc" onclick="sc('system info দাও')">SYSTEM</div>
+      <div class="qc" onclick="sc('chrome খোলো')">CHROME</div>
+      <div class="qc" onclick="sc('আবহাওয়া কেমন?')">WEATHER</div>
+      <div class="qc" onclick="sc('video download করো')">DOWNLOAD</div>
+      <div class="qc" onclick="sc('screen share শুরু করো')">SCREEN</div>
+      <div class="qc" onclick="sc('shortcuts দেখাও')">SHORTCUTS</div>
+      <div class="qc" onclick="sc('youtube খোলো')">YOUTUBE</div>
+      <div class="qc" onclick="sc('volume up করো')">VOL UP</div>
+      <div class="qc" onclick="sc('face system চালু করো')">FACE ON</div>
+      <div class="qc" onclick="sc('কী কী app চলছে?')">RUNNING</div>
+      <div class="qc" onclick="sc('screenshot তোলো')">SHOT</div>
+      <div class="qc" onclick="sc('10 মিনিট পর মনে করিয়ে দাও')">REMIND</div>
+    </div>
+    <div class="pt">LIVE FEED</div>
+    <div class="af" id="af"></div>
+    <div class="ss">
+      <div class="sv2"><div class="sv2v" id="cc">0</div><div class="sv2l">CMDS</div></div>
+      <div class="sv2"><div class="sv2v" id="ut">00:00</div><div class="sv2l">UPTIME</div></div>
+      <div class="sv2"><div class="sv2v" id="mc2">0</div><div class="sv2l">MSGS</div></div>
+    </div>
+  </div>
+
+</div><!-- /body -->
+
+<!-- Footer -->
+<div class="ftr">
+  <div class="fs"><div class="fsv" id="fc">--%</div><div class="fsl">CPU</div></div>
+  <div class="fs"><div class="fsv" id="fr">--%</div><div class="fsl">RAM</div></div>
+  <div class="ftk"><div class="tkt">JARVIS AI SYSTEM ONLINE • VOICE ENGINE ACTIVE • MEMORY LOADED • FACE RECOGNITION STANDBY • DOWNLOAD ENGINE READY • WEB SEARCH ONLINE • ALL SYSTEMS NOMINAL •</div></div>
+  <div class="fs"><div class="fsv" style="color:var(--green)">LIVE</div><div class="fsl">STATUS</div></div>
+  <div class="fs"><div class="fsv" id="fb2">--</div><div class="fsl">BATTERY</div></div>
+</div>
+
+</div><!-- /app -->
+
+<script>
+const API='http://localhost:5001/api';
+let cmds=0,msgs=0,rec=false,camOn=false,t0=Date.now();
+
+// Boot sequence
+const bmsgs=['INITIALIZING...','VOICE ENGINE LOADING...','AI CORE CONNECTING...','MEMORY ONLINE...','FACE SYSTEM STANDBY...','JARVIS READY.'];
+let bi=0;
+const biv=setInterval(()=>{if(++bi<bmsgs.length)document.getElementById('bm').textContent=bmsgs[bi];else clearInterval(biv);},450);
+
+// Visualizer
+const vz=document.getElementById('vz');
+for(let i=0;i<50;i++){const b=document.createElement('div');b.className='vb';const mn=Math.floor(Math.random()*3+2),mx=Math.floor(Math.random()*28+7),d=(Math.random()*.7+.35).toFixed(2);b.style.cssText=`--mn:${mn}px;--mx:${mx}px;--d:${d}s;height:${mn}px`;b.style.animationDelay=(Math.random()*.5)+'s';vz.appendChild(b);}
+function animVz(a){document.querySelectorAll('.vb').forEach(b=>{b.style.setProperty('--mx',Math.floor(Math.random()*(a?52:28)+7)+'px')});}
+
+// Clock & uptime
+function tick(){
+  const n=new Date();
+  document.getElementById('clk').textContent=n.toTimeString().slice(0,8);
+  document.getElementById('dt').textContent=n.toLocaleDateString('en-GB').replace(/\//g,'.');
+  const s=Math.floor((Date.now()-t0)/1000);
+  document.getElementById('ut').textContent=`${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
+}
+setInterval(tick,1000);tick();
+
+// AI State
+function setAIS(s){
+  const el=document.getElementById('ais');
+  el.className='aist '+(s!=='standby'?s:'');
+  el.textContent={standby:'STANDBY',listening:'LISTENING...',speaking:'SPEAKING',processing:'PROCESSING',running:'RUNNING'}[s]||s.toUpperCase();
+}
+
+// SSE
+function sse(){
+  const es=new EventSource(`${API}/events`);
+  es.onmessage=e=>{try{const d=JSON.parse(e.data);if(d.type!=='ping')handle(d);}catch(err){}};
+  es.onerror=()=>setTimeout(sse,3000);
+}
+
+function handle(e){
+  switch(e.type){
+    case 'message': addMsg(e.data); break;
+    case 'state_change': updateSt(e.data); break;
+    case 'system': updateSys(e.data); break;
+    case 'tool_start': alert3(`⚡ Running: ${e.data.tool}`,''); setAIS('running'); document.getElementById('ct').textContent='Running: '+e.data.tool; break;
+    case 'tool_end': alert3(`✅ Done: ${e.data.tool}`,'ok'); setAIS('standby'); document.getElementById('ct').textContent='Done: '+e.data.tool; break;
+    case 'face': updateFace(e.data); break;
+    case 'clear': document.getElementById('cw').innerHTML=''; msgs=0; document.getElementById('mc2').textContent=0; break;
+  }
+}
+
+function updateSt(d){
+  if(d.is_speaking!==undefined){setAIS(d.is_speaking?'speaking':'standby');animVz(d.is_speaking);}
+  if(d.is_listening!==undefined&&d.is_listening)setAIS('listening');
+  if(d.current_command!==undefined){document.getElementById('ct').textContent=d.current_command;cmds++;document.getElementById('cc').textContent=cmds;}
+}
+
+function updateSys(d){
+  if(d.cpu!==undefined){document.getElementById('cv').textContent=d.cpu+'%';document.getElementById('cb').style.width=d.cpu+'%';document.getElementById('cb').className='bf'+(d.cpu>80?' d':d.cpu>60?' w':'');document.getElementById('fc').textContent=d.cpu+'%';}
+  if(d.ram!==undefined){document.getElementById('rv').textContent=d.ram+'%';document.getElementById('rb').style.width=d.ram+'%';document.getElementById('fr').textContent=d.ram+'%';}
+  if(d.battery!==undefined){const b=d.battery+'%'+(d.battery_charging?'⚡':'');document.getElementById('bat').textContent=b;document.getElementById('batl').textContent=b;document.getElementById('batb').style.width=d.battery+'%';document.getElementById('fb2').textContent=b;}
+}
+
+function updateFace(d){
+  if(d.name){document.getElementById('fn').textContent=d.name;document.getElementById('fem').textContent='EMOTION: '+(d.emotion||'NEUTRAL').toUpperCase();document.getElementById('fo').style.display='block';document.getElementById('fd').className='md';document.getElementById('mf').classList.add('on');alert3('👤 '+d.name,'ok');}
+  else{document.getElementById('fo').style.display='none';document.getElementById('fd').className='md off';}
+}
+
+// Messages
+function addMsg(m){
+  const w=document.getElementById('cw');
+  const d=document.createElement('div');
+  const av=m.role==='user'?'JB':m.role==='tool'||m.role==='tool_result'?'⚡':'J';
+  d.className=`msg ${m.role}${m.status==='running'?' running':''}`;
+  d.innerHTML=`<div class="mav">${av}</div><div class="mb"><div class="mbl">${esc(m.text)}</div><div class="mt">${m.role.toUpperCase()} • ${m.time||''}</div></div>`;
+  w.appendChild(d);
+  // Only scroll the chat box, not the page
+  w.scrollTop=w.scrollHeight;
+  msgs++;document.getElementById('mc2').textContent=msgs;
+}
+function esc(t){return(t||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+function alert3(txt,type=''){
+  const f=document.getElementById('af');
+  const d=document.createElement('div');
+  d.className='ai2 '+(type==='ok'?'ok':type==='w'?'w':type==='e'?'e':'');
+  d.innerHTML=`<span class="at2">${new Date().toTimeString().slice(0,8)}</span>${txt}`;
+  f.insertBefore(d,f.firstChild);
+  while(f.children.length>30)f.removeChild(f.lastChild);
+}
+
+// Send message
+function send(){
+  const inp=document.getElementById('ui');
+  const txt=inp.value.trim();
+  if(!txt)return;
+  inp.value='';
+  addMsg({role:'user',text:txt,time:new Date().toTimeString().slice(0,8),status:'done'});
+  document.getElementById('ct').textContent=txt;
+  cmds++;document.getElementById('cc').textContent=cmds;
+  fetch(`${API}/message`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:txt})}).catch(()=>{});
+  callAI(txt);
+}
+
+async function callAI(txt){
+  setAIS('processing');
+  try{
+    const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:1000,system:'তুমি Jarvis — Jobair এর AI assistant। সংক্ষিপ্ত বাংলায় উত্তর দাও।',messages:[{role:'user',content:txt}]})});
+    const data=await r.json();
+    const reply=data.content?.[0]?.text||'...';
+    addMsg({role:'jarvis',text:reply,time:new Date().toTimeString().slice(0,8),status:'done'});
+    spk(reply);setAIS('speaking');
+  }catch(e){
+    addMsg({role:'jarvis',text:'Voice interface active — command processing via Jarvis AI.',time:new Date().toTimeString().slice(0,8),status:'done'});
+    setAIS('standby');
+  }
+}
+
+document.getElementById('ui').addEventListener('keydown',e=>{if(e.key==='Enter')send();});
+function sc(t){document.getElementById('ui').value=t;document.getElementById('ui').focus();}
+function clearChat(){fetch(`${API}/clear`,{method:'POST'}).catch(()=>{});document.getElementById('cw').innerHTML='';msgs=0;document.getElementById('mc2').textContent=0;}
+
+// Mic
+let recog=null;
+function toggleMic(){
+  if(!('webkitSpeechRecognition'in window||'SpeechRecognition'in window)){alert3('❌ Mic not supported','e');return;}
+  if(rec){recog?.stop();return;}
+  recog=new(window.SpeechRecognition||window.webkitSpeechRecognition)();
+  recog.lang='bn-BD';
+  recog.onstart=()=>{rec=true;document.getElementById('mb').classList.add('on');document.getElementById('mb').textContent='⏹';setAIS('listening');animVz(true);alert3('🎤 Listening...','');};
+  recog.onresult=e=>{document.getElementById('ui').value=e.results[0][0].transcript;send();};
+  recog.onend=()=>{rec=false;document.getElementById('mb').classList.remove('on');document.getElementById('mb').textContent='🎤';animVz(false);};
+  recog.onerror=()=>{rec=false;document.getElementById('mb').classList.remove('on');document.getElementById('mb').textContent='🎤';};
+  recog.start();
+}
+
+function spk(txt){
+  if(!window.speechSynthesis)return;
+  window.speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(txt);u.lang='bn-BD';
+  u.onend=()=>setAIS('standby');
+  window.speechSynthesis.speak(u);
+}
+
+// Camera
+let camInt=null;
+function toggleCam(){
+  if(camOn){
+    camOn=false;clearInterval(camInt);
+    fetch(`${API}/camera/stop`,{method:'POST'}).catch(()=>{});
+    document.getElementById('fi').style.display='none';document.getElementById('fph').style.display='flex';
+    document.getElementById('fo').style.display='none';document.getElementById('fd').className='md off';
+    document.getElementById('mf').classList.remove('on');alert3('📷 Camera off','w');
+  }else{
+    camOn=true;fetch(`${API}/camera/start`,{method:'POST'}).catch(()=>{});
+    document.getElementById('fph').style.display='none';document.getElementById('fi').style.display='block';
+    document.getElementById('fd').className='md';document.getElementById('mf').classList.add('on');
+    alert3('📷 Camera on','ok');
+    camInt=setInterval(()=>{fetch(`${API}/camera/frame`).then(r=>r.json()).then(d=>{if(d.frame)document.getElementById('fi').src='data:image/jpeg;base64,'+d.frame;}).catch(()=>{});},150);
+  }
+}
+
+// Init
+fetch(`${API}/state`).then(r=>r.json()).then(d=>{
+  if(d.messages&&d.messages.length)d.messages.forEach(addMsg);
+  if(d.system)updateSys(d.system);
+  alert3('✅ Server connected','ok');
+}).catch(()=>alert3('⚠️ Standalone mode','w'));
+
+sse();
+
+setTimeout(()=>{
+  alert3('🚀 UI initialized','ok');
+  alert3('🧠 All modules ready','ok');
+  addMsg({role:'jarvis',text:'আস্সালামুয়ালাইকুম Jobair! Jarvis online। সব systems ready। কী করতে পারি?',time:new Date().toTimeString().slice(0,8),status:'done'});
+},3200);
+</script>
+</body>
+</html>
